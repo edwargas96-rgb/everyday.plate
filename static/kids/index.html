@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Everyday Plate Kids · 60 School Lunch Recipes</title>
+<meta name="description" content="60 kid-approved recipes and a 4-week family meal plan, made for parents of kids ages 6 to 14 with prediabetes.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png">
+<style>
+@font-face{font-family:"Lora";font-weight:500;font-display:swap;src:url(/fonts/Lora-500.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400 700;font-display:swap;src:url(/fonts/SourceSans3.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:600;font-display:swap;src:url(/fonts/Caveat-600.woff2) format("woff2")}
+:root{--navy:#172B4D;--blue:#2563EB;--blue-d:#1D4ED8;--sky:#A9C4FF;--tint:#EFF4FF;--white:#fff;--ink:#242B36;--muted:#566171;--line:#DCE5F5;
+--sun:#FFC94D;--leaf:#5CC28A;--berry:#FF7A8A;
+--serif:"Lora",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--hand:"Caveat","Segoe Script",cursive}
+*{box-sizing:border-box}
+html{font-size:18px;scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(1.9rem,6vw,3rem)}h2{font-size:clamp(1.5rem,4.5vw,2.1rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}.narrow{max-width:720px;margin:0 auto}.center{text-align:center}
+.hand{font-family:var(--hand);font-size:1.5rem;color:var(--blue)}
+section{position:relative;padding:64px 0;overflow:hidden}
+.bg-tint{background:var(--tint)}.bg-navy{background:var(--navy);color:#E2E6ED}.bg-navy h2,.bg-navy h3{color:#fff}
+/* playful bits */
+.dots{background-image:radial-gradient(var(--sky) 1.6px,transparent 1.7px);background-size:22px 22px}
+.doodle{position:absolute;pointer-events:none;opacity:.9}
+.star{width:34px;height:34px}
+.tag{display:inline-block;background:var(--sun);color:var(--navy);font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:4px 12px;border-radius:999px;transform:rotate(-2deg)}
+.squiggle{display:block;margin:6px auto 18px;width:120px}
+/* header */
+.top{padding:18px 0;text-align:center;border-bottom:3px dashed var(--line)}
+.logo-k{font-family:var(--serif);font-size:1.35rem;color:var(--navy)}.logo-k b{font-family:var(--hand);font-size:1.9rem;color:var(--blue);font-weight:600;margin-left:4px}
+/* hero */
+.hero{padding-top:44px}
+.sub{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 auto 28px}
+.slot{background:#fff;border:3px dashed #BFD0EE;border-radius:24px;display:flex;align-items:center;justify-content:center;color:#9AAFD3;font-weight:700;text-align:center;padding:16px}
+.slot.mock{aspect-ratio:4/3;max-width:640px;margin:0 auto;box-shadow:0 12px 32px rgba(23,43,77,.10)}
+.slot.sq{aspect-ratio:1/1}.slot.port{aspect-ratio:3/4}.slot.round{aspect-ratio:1/1;border-radius:50%;width:96px;font-size:.7rem;padding:6px}
+.bullets{list-style:none;padding:0;margin:28px auto 0;max-width:640px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bullets li{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;font-weight:600;color:var(--navy);font-size:.95rem}
+.bullets li span{font-size:1.4rem}
+/* buttons */
+.buy{margin:32px auto 0;max-width:460px;text-align:center}
+.btn{display:block;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:1.15rem;padding:18px 24px;border-radius:999px;box-shadow:0 6px 0 var(--blue-d);transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--blue-d)}
+.mini{font-size:.8rem;color:var(--muted);margin-top:12px}.bg-navy .mini{color:#B9C4D6}.mini a{color:inherit}
+.price{font-family:var(--serif);font-size:2.6rem;color:var(--navy)}.price s{font-size:1.2rem;color:var(--muted);margin-right:8px}
+/* grids & cards */
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px}
+.card .num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+.card:nth-child(4n+2) .num{background:var(--leaf)}.card:nth-child(4n+3) .num{background:var(--berry)}.card:nth-child(4n+4) .num{background:var(--sun);color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.inside .card{display:flex;gap:16px;align-items:flex-start}.inside .slot{flex:none;width:96px;aspect-ratio:3/4;border-radius:14px;font-size:.65rem;padding:6px}
+.pill{display:inline-block;background:var(--tint);color:var(--blue);font-weight:700;font-size:.8rem;border-radius:999px;padding:2px 10px;margin:6px 6px 0 0}
+.quote{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px;position:relative}
+.quote .who{display:flex;gap:12px;align-items:center;margin-top:12px;color:var(--muted);font-size:.9rem}
+.quote .slot.round{width:56px}
+.rd{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:center;background:#fff;border:3px solid var(--sky);border-radius:24px;padding:24px}
+.guar{display:flex;gap:20px;align-items:center;background:#fff;border-radius:24px;padding:24px;border:3px dashed var(--leaf)}
+.seal{flex:none;width:110px;height:110px;border-radius:50%;background:var(--leaf);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;line-height:1.1;transform:rotate(-8deg)}
+.seal b{font-size:2rem}
+details{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}details p{margin:10px 0 0;color:var(--muted)}
+.fit li{margin-bottom:6px}
+footer{background:var(--navy);color:#B9C4D6;padding:36px 0;font-size:.85rem}footer a{color:#fff}
+@media(max-width:760px){.g3,.g4{grid-template-columns:1fr 1fr}.g2,.rd{grid-template-columns:1fr}.bullets{grid-template-columns:1fr}.guar{flex-direction:column;text-align:center}.rd .slot{margin:0 auto;width:140px}}
+@media(max-width:460px){.g3,.g4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="logo-k">The Everyday Plate <b>Kids</b> <svg width="18" height="18" viewBox="0 0 24 24" fill="#FF7A8A" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div></header>
+
+<!-- 1. HERO -->
+<section class="hero dots center">
+  <svg class="doodle star" style="left:6%;top:40px" viewBox="0 0 24 24" fill="#FFC94D"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7L12 17.6 5.7 21.3l1.6-7L2 9.6 9 9z"/></svg>
+  <svg class="doodle star" style="right:7%;top:120px;width:24px" viewBox="0 0 24 24" fill="#5CC28A"><circle cx="12" cy="12" r="10"/></svg>
+  <svg class="doodle star" style="right:12%;top:30px;width:28px" viewBox="0 0 24 24" fill="#FF7A8A"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+  <div class="wrap">
+    <span class="tag">For parents of kids ages 6 to 14</span>
+    <h1 style="margin-top:16px">60 Recipes Your Child With Prediabetes Can Take to School</h1>
+    <p class="sub">A printable kit with kid-approved lunches, breakfasts, dinners and snacks, plus a 4-week family meal plan and weekly grocery lists. Tonight's dinner becomes tomorrow's lunchbox, and the whole family eats the same food.</p>
+    <div class="slot mock">[KIT MOCKUP]</div>
+    <ul class="bullets">
+      <li><span>🍎</span>60 kid-approved recipes</li>
+      <li><span>🗓️</span>4-week family meal plan</li>
+      <li><span>⚡</span>Instant digital download</li>
+      <li><span>♾️</span>Lifetime access</li>
+      <li><span>🖨️</span>Print at home or use on your phone</li>
+      <li><span>💚</span>7-day money-back guarantee</li>
+    </ul>
+    <div class="buy">
+      <a class="btn" href="#" data-checkout>YES, I WANT THE KIDS KIT</a>
+      <p class="mini">Educational information only, not medical advice. <a href="/disclaimer/">Read more</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. WHAT'S INSIDE -->
+<section class="bg-tint inside">
+  <div class="wrap">
+    <div class="center"><p class="hand">everything in one kit</p><h2>What's inside</h2>
+    <svg class="squiggle" viewBox="0 0 120 12"><path d="M2 6q10-8 20 0t20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#FFC94D" stroke-width="4" stroke-linecap="round"/></svg></div>
+    <div class="grid g2">
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">0</span><h3>Start Here: Your First 7 Days</h3><p>One page a day: what to serve, what to buy and one small family habit. Open the kit and know exactly where to begin.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">1</span><h3>4-Week Family Meal Plan</h3><p>Breakfast, school lunch, after-school snack and dinner for four weeks. One menu for the whole family.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">2</span><h3>60 Kid-Approved Recipes</h3><p>Familiar food kids already like, made simple.</p><span class="pill">15 breakfasts</span><span class="pill">20 dinners</span><span class="pill">15 lunchboxes</span><span class="pill">10 snacks</span></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">3</span><h3>Weekly Grocery Lists</h3><p>One list per week, with a budget-friendly swap for pricier items.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">4</span><h3>40 "Won't Eat It? Try This" Cards</h3><p>Easy swaps for picky eaters, so dinner stays calm.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">5</span><h3>Pediatrician Visit Sheet</h3><p>Questions to bring, space for the doctor's own instructions and your follow-up date.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">6</span><h3>Talking With Your Child</h3><p>Kind, simple words for ages 6–9 and 10–14. No shame, no "bad food" talk.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">7</span><h3>Parties, Holidays &amp; Eating Out</h3><p>Birthday cake, school events, grandma's house and the drive-thru.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">8</span><h3>Caregiver Agreement Sheet</h3><p>One page so parents, grandparents and sitters follow the same plan.</p></div></div>
+      <div class="card"><div class="slot">[COVER]</div><div><span class="num">9</span><h3>Fridge Planner</h3><p>The whole week on one page, right where everyone can see it.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. A LOOK INSIDE -->
+<section class="center">
+  <div class="wrap">
+    <p class="hand">peek inside</p><h2>What the pages look like</h2>
+    <p class="sub">Every recipe shows the prep time, an approximate cost per serving, a step your child can help with, and a <b>Tomorrow's Lunchbox</b> tag when tonight's dinner turns into tomorrow's lunch.</p>
+    <div class="grid g4">
+      <div class="slot port">[PAGE IMAGE 1]</div><div class="slot port">[PAGE IMAGE 2]</div><div class="slot port">[PAGE IMAGE 3]</div><div class="slot port">[PAGE IMAGE 4]</div>
+    </div>
+    <div class="buy">
+      <a class="btn" href="#" data-checkout>GET THE 60 RECIPES</a>
+      <p class="mini">Educational information only, not medical advice. <a href="/disclaimer/">Read more</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section class="bg-tint">
+  <div class="wrap center">
+    <p class="hand">easy as 1, 2, 3</p><h2>How it works</h2>
+    <div class="grid g3" style="text-align:left;margin-top:20px">
+      <div class="card"><span class="num">1</span><h3>Download</h3><p>Get the kit by email right after checkout.</p></div>
+      <div class="card"><span class="num">2</span><h3>Open "Start Here"</h3><p>Follow the first 7 days, one simple page at a time.</p></div>
+      <div class="card"><span class="num">3</span><h3>Cook once, pack twice</h3><p>Make dinner for the family and pack the leftovers for school.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. BONUSES -->
+<section class="dots">
+  <div class="wrap">
+    <div class="center"><span class="tag">Free bonuses</span><h2 style="margin-top:14px">Bonuses included</h2></div>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card" style="display:flex;gap:16px"><div class="slot sq" style="width:110px;flex:none;font-size:.7rem">[BONUS IMAGE]</div><div><h3>School Cafeteria Guide</h3><p>How to help your child choose at the school lunch line.</p></div></div>
+      <div class="card" style="display:flex;gap:16px"><div class="slot sq" style="width:110px;flex:none;font-size:.7rem">[BONUS IMAGE]</div><div><h3>[BONUS 2 NAME]</h3><p>[Short description of the second bonus.]</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TESTIMONIALS -->
+<section class="bg-tint">
+  <div class="wrap">
+    <div class="center"><p class="hand">from real families</p><h2>What families are saying</h2></div>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot round">[PHOTO]</div><div><b>[Name]</b><br>[City, state]</div></div></div>
+      <div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot round">[PHOTO]</div><div><b>[Name]</b><br>[City, state]</div></div></div>
+      <div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot round">[PHOTO]</div><div><b>[Name]</b><br>[City, state]</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. NUTRITIONIST -->
+<section>
+  <div class="wrap narrow">
+    <div class="rd">
+      <div class="slot sq" style="border-radius:50%">[NUTRITIONIST PHOTO]</div>
+      <div><span class="tag" style="background:var(--sky)">Recipe review</span><h3 style="margin-top:10px">Reviewed by a nutrition professional</h3>
+      <p>"[NUTRITIONIST STATEMENT: what she reviewed and when]"</p>
+      <p style="margin:0;color:var(--muted)"><b>[Name]</b>, [credentials and license number]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FIT -->
+<section class="bg-tint">
+  <div class="wrap">
+    <div class="grid g2">
+      <div class="card"><h3>💙 This kit is for you if…</h3><ul class="fit"><li>Your child (6 to 14) was told their blood sugar is in the prediabetes range</li><li>You want a ready plan for this week, not more reading</li><li>You'd like the whole family to eat the same food</li><li>Packing school lunches is a daily headache</li></ul></div>
+      <div class="card"><h3>🤍 It's not for you if…</h3><ul class="fit"><li>You're looking for a diet or a weight program for your child</li><li>You want to replace your pediatrician's care</li><li>Your child has type 1 diabetes or another condition with a specific meal plan</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. OFFER + GUARANTEE -->
+<section class="center dots">
+  <div class="wrap narrow">
+    <p class="hand">everything you get today</p><h2>The Everyday Plate Kids</h2>
+    <div class="card" style="text-align:left;margin:18px 0">
+      <p>✅ Start Here: Your First 7 Days<br>✅ 4-Week Family Meal Plan<br>✅ 60 Kid-Approved Recipes<br>✅ Weekly Grocery Lists<br>✅ 40 Picky-Eater Swap Cards<br>✅ Pediatrician Visit Sheet<br>✅ Talking With Your Child<br>✅ Parties, Holidays &amp; Eating Out<br>✅ Caregiver Agreement Sheet<br>✅ Fridge Planner<br>🎁 Bonus: School Cafeteria Guide</p>
+    </div>
+    <div class="price"><s>$[FULL PRICE]</s>$[PRICE]</div>
+    <p class="mini" style="margin-top:0">One-time payment · Lifetime access</p>
+    <div class="buy" style="margin-top:16px">
+      <a class="btn" href="#" data-checkout>GET INSTANT ACCESS</a>
+      <p class="mini">Educational information only, not medical advice. <a href="/disclaimer/">Read more</a></p>
+    </div>
+    <div class="guar" style="margin-top:40px;text-align:left">
+      <div class="seal"><b>7</b>DAY<br>GUARANTEE</div>
+      <div><h3>Try it for 7 days</h3><p style="margin:0">If the kit isn't a good fit for your family, email us within 7 days and we'll refund you. No questions asked.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="bg-tint">
+  <div class="wrap narrow">
+    <div class="center"><h2>Questions parents ask</h2></div>
+    <details><summary>What ages is this kit for?</summary><p>Kids ages 6 to 14. The recipes are family meals, so everyone at the table can eat them.</p></details>
+    <details><summary>Is it a diet for my child?</summary><p>No. There's no calorie counting, no weighing and no "forbidden foods." It's a practical meal plan for the whole family.</p></details>
+    <details><summary>My child is a very picky eater. Will this work?</summary><p>The recipes use foods kids already know, and the 40 swap cards help when they won't eat something.</p></details>
+    <details><summary>Do I need to talk to my pediatrician first?</summary><p>Yes. Always follow the guidance of your child's pediatrician or dietitian. The kit has a sheet to bring to your next visit.</p></details>
+    <details><summary>What about food allergies?</summary><p>Each recipe lists its ingredients so you can check them. Adjust or skip any recipe that doesn't suit your child.</p></details>
+    <details><summary>How do I get the kit?</summary><p>Right after checkout you'll receive an email with the download link. Print at home or use it on your phone.</p></details>
+    <details><summary>Is the kit a physical product?</summary><p>No, it's a digital download. Nothing is shipped.</p></details>
+    <details><summary>What if it's not right for us?</summary><p>You have 7 days to ask for a full refund.</p></details>
+    <div class="buy">
+      <a class="btn" href="#" data-checkout>YES, I WANT THE KIDS KIT</a>
+      <p class="mini">Educational information only, not medical advice. <a href="/disclaimer/">Read more</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap center">
+    <p><b>The Everyday Plate Kids</b></p>
+    <p>This kit is for educational purposes only and is not medical advice. It does not replace the care of your child's pediatrician, registered dietitian or care team. Always follow their guidance before changing your child's meals.</p>
+    <p><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a></p>
+  </div>
+</footer>
+</body>
+</html>
