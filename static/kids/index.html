@@ -34,7 +34,7 @@ section{padding:46px 0}
 .hero h1{margin-bottom:8px}
 .sub{font-size:.95rem;color:var(--muted);margin:0 0 16px;max-width:520px}
 .slot{background:#fff;border:2px dashed #D9CBB0;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#B3A27F;font-weight:700;font-size:.8rem;text-align:center;padding:12px}
-.mock{aspect-ratio:16/11;width:100%;box-shadow:0 14px 34px rgba(23,43,77,.10)}
+.mock{aspect-ratio:1400/876;width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 14px 34px rgba(23,43,77,.14)}
 .bul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
 .bul li{display:flex;gap:8px;align-items:flex-start;font-weight:600;color:var(--navy);font-size:.9rem;line-height:1.3}
 .ck{flex:none;width:18px;height:18px;margin-top:1px}
@@ -47,6 +47,7 @@ section{padding:46px 0}
 /* inside grid */
 .inside{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
 .tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.tile .cov{display:block;width:100%;height:auto;border-radius:10px;pointer-events:none}
 .tile .slot{aspect-ratio:3/4;border-radius:10px;font-size:.65rem;padding:6px}
 .tile b{font-family:var(--serif);font-weight:500;color:var(--navy);font-size:.9rem;line-height:1.25}
 .tile span{font-size:.78rem;color:var(--muted);line-height:1.35}
@@ -65,6 +66,7 @@ section{padding:46px 0}
 .who{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.82rem}
 .who .slot{width:44px;height:44px;border-radius:50%;padding:0;font-size:.55rem}
 .bonus{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}
+.bonus .cov{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:10px;pointer-events:none}
 .bonus .slot{aspect-ratio:4/3;margin-bottom:10px}
 .bonus p{font-size:.85rem;color:var(--muted);margin:0}
 /* steps */
@@ -167,7 +169,7 @@ body.unlocked .unlocked-bar{display:block}
         <p class="mini">Educational information only, not medical advice. <a href="/disclaimer/">Read more</a></p>
       </div>
     </div>
-    <div class="slot mock">[KIT MOCKUP]</div>
+    <img class="mock" src="/kids/img/kit-mockup.webp" alt="The Everyday Plate Kids printable kit: all 10 parts" width="1400" height="876" fetchpriority="high">
   </div>
 </section>
 
@@ -216,16 +218,16 @@ body.unlocked .unlocked-bar{display:block}
   <div class="wrap">
     <div class="center"><span class="kicker">everything in one kit</span><h2>What's inside</h2><span class="rule"></span></div>
     <div class="car inside-car" data-car><div class="track">
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>START HERE</em><b>Your First 7 Days</b><span>One page a day, so you know where to begin.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>PLAN</em><b>4-Week Family Meal Plan</b><span>Breakfast, lunch, snack and dinner.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>RECIPES</em><b>60 Kid-Approved Recipes</b><span>15 breakfasts, 20 dinners, 15 lunchboxes, 10 snacks.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>SHOP</em><b>Weekly Grocery Lists</b><span>With budget-friendly swaps.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>PICKY EATERS</em><b>40 Swap Cards</b><span>"Won't eat it? Try this."</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>DOCTOR</em><b>Pediatrician Visit Sheet</b><span>Questions to bring and notes.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>TALK</em><b>Talking With Your Child</b><span>Kind words for ages 6–9 and 10–14.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>EVENTS</em><b>Parties &amp; Eating Out</b><span>Birthdays, holidays, grandma's house.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>FAMILY</em><b>Caregiver Agreement</b><span>Everyone on the same page.</span></div></div>
-      <div class="it"><div class="tile"><div class="slot">[COVER]</div><em>FRIDGE</em><b>Weekly Fridge Planner</b><span>The whole week on one page.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-start-here.webp" alt="" width="600" height="777" loading="lazy"><em>START HERE</em><b>Your First 7 Days</b><span>One page a day, so you know where to begin.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-meal-plan.webp" alt="" width="600" height="777" loading="lazy"><em>PLAN</em><b>4-Week Family Meal Plan</b><span>Breakfast, lunch, snack and dinner.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-recipes.webp" alt="" width="600" height="777" loading="lazy"><em>RECIPES</em><b>60 Kid-Approved Recipes</b><span>15 breakfasts, 20 dinners, 15 lunchboxes, 10 snacks.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-grocery.webp" alt="" width="600" height="777" loading="lazy"><em>SHOP</em><b>Weekly Grocery Lists</b><span>With budget-friendly swaps.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-swap-cards.webp" alt="" width="600" height="777" loading="lazy"><em>PICKY EATERS</em><b>40 Swap Cards</b><span>"Won't eat it? Try this."</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-pediatrician.webp" alt="" width="600" height="777" loading="lazy"><em>DOCTOR</em><b>Pediatrician Visit Sheet</b><span>Questions to bring and notes.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-talking.webp" alt="" width="600" height="777" loading="lazy"><em>TALK</em><b>Talking With Your Child</b><span>Kind words for ages 6–9 and 10–14.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-parties.webp" alt="" width="600" height="777" loading="lazy"><em>EVENTS</em><b>Parties &amp; Eating Out</b><span>Birthdays, holidays, grandma's house.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-caregivers.webp" alt="" width="600" height="777" loading="lazy"><em>FAMILY</em><b>Caregiver Agreement</b><span>Everyone on the same page.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-fridge-planner.webp" alt="" width="600" height="777" loading="lazy"><em>FRIDGE</em><b>Weekly Fridge Planner</b><span>The whole week on one page.</span></div></div>
     </div></div>
   </div>
 </section>
@@ -251,9 +253,10 @@ body.unlocked .unlocked-bar{display:block}
   <div class="wrap">
     <div class="center"><span class="kicker">included free</span><h2>Bonuses</h2><span class="rule"></span></div>
     <div class="car" data-car><div class="track">
-      <div class="it"><div class="bonus"><div class="slot">[BONUS COVER]</div><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
-      <div class="it"><div class="bonus"><div class="slot">[BONUS COVER]</div><h3>[BONUS 2]</h3><p>[Short description]</p></div></div>
-      <div class="it"><div class="bonus"><div class="slot">[BONUS COVER]</div><h3>[BONUS 3]</h3><p>[Short description]</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-cafeteria.webp" alt="" width="600" height="777" loading="lazy"><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-cafeteria.webp" alt="" width="600" height="777" loading="lazy"><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
     </div></div>
   </div>
 </section>
@@ -307,6 +310,7 @@ body.unlocked .unlocked-bar{display:block}
         <li><svg class="ck"><use href="#ck"/></svg>Pediatrician, talk and party guides</li>
         <li><svg class="ck"><use href="#ck"/></svg>Caregiver sheet + Fridge Planner</li>
         <li><svg class="ck"><use href="#ck"/></svg>Bonus: School Cafeteria Guide</li>
+        <li><svg class="ck"><use href="#ck"/></svg>Bonus: Lunchbox Ideas Cards</li>
       </ul>
       <div class="center">
         <div class="price"><s>$[FULL]</s>$[PRICE]</div>
