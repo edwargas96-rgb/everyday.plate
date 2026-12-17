@@ -194,12 +194,13 @@ body.unlocked .unlocked-bar{display:block}
 .offer li .vp{font-weight:700;color:#8a94a6;text-decoration:line-through;white-space:nowrap}
 .vtot{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed #cfd8ea;margin-top:10px;padding-top:10px;font-weight:700}
 .vtot s{color:#C2362B;font-size:1.15rem}
+.timer{margin:10px auto 14px;font-weight:700;color:var(--tomato);font-size:.95rem}.timer b{font-variant-numeric:tabular-nums;font-size:1.2rem}.cd{font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><symbol id="ck" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#C2362B"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
 
-<div class="unlocked-bar">Your lunchbox discount is applied: code <span data-code>LUNCHBOX</span></div>
+<div class="unlocked-bar">Your lunchbox discount is applied: code <span data-code>LUNCHBOX</span> · expires in <span class="cd" data-cd>15:00</span></div>
 <div class="topbar"><div class="wrap"><span class="brand">The Everyday Plate <i>Kids</i></span></div></div>
 
 <!-- HERO -->
@@ -241,7 +242,45 @@ body.unlocked .unlocked-bar{display:block}
 </section>
 
 
+<!-- TESTIMONIALS carousel -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center"><span class="kicker">from real families</span><h2>What families are saying</h2><span class="rule"></span></div>
+    <div class="car quotes" data-car><div class="track">
+      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
+      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
+      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
+      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
+    </div></div>
+  </div>
+</section>
+
 <!-- LUNCHBOX GAME -->
+<section class="lb-sec" id="lunchbox">
+  <div class="wrap">
+    <span class="kicker">a little surprise</span>
+    <h2>Open the lunchbox, unlock your discount</h2>
+    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
+    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
+      <svg viewBox="0 0 240 190" aria-hidden="true">
+        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
+        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
+        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
+        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
+        <g class="lid">
+          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
+          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
+        </g>
+        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
+      </svg>
+    </button>
+    <span class="lb-hint">Tap the lunchbox</span>
+  </div>
+</section>
+
+
+
 <!-- WHAT'S INSIDE -->
 <section>
   <div class="wrap">
@@ -286,19 +325,6 @@ body.unlocked .unlocked-bar{display:block}
       <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
       <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-cafeteria.webp" alt="" width="600" height="777" loading="lazy"><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
       <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
-    </div></div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS carousel -->
-<section class="alt">
-  <div class="wrap">
-    <div class="center"><span class="kicker">from real families</span><h2>What families are saying</h2><span class="rule"></span></div>
-    <div class="car quotes" data-car><div class="track">
-      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
-      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
-      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
-      <div class="it"><div class="quote"><p>"[REAL REVIEW]"</p><div class="who"><div class="slot">[PHOTO]</div><span><b>[Name]</b><br>[City, state]</span></div></div></div>
     </div></div>
   </div>
 </section>
@@ -355,30 +381,6 @@ body.unlocked .unlocked-bar{display:block}
     <div class="guar"><div class="seal"><b>7</b>DAY<br>GUARANTEE</div><p><b>Try it for 7 days.</b> If the kit isn't a good fit for your family, email us within 7 days for a full refund.</p></div>
   </div>
 </section>
-
-<section class="lb-sec" id="lunchbox">
-  <div class="wrap">
-    <span class="kicker">a little surprise</span>
-    <h2>Open the lunchbox, unlock your discount</h2>
-    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
-    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
-      <svg viewBox="0 0 240 190" aria-hidden="true">
-        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
-        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
-        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
-        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
-        <g class="lid">
-          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
-          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
-        </g>
-        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
-        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
-      </svg>
-    </button>
-    <span class="lb-hint">Tap the lunchbox</span>
-  </div>
-</section>
-
 
 <!-- FAQ -->
 <section class="alt">
@@ -476,11 +478,21 @@ body.unlocked .unlocked-bar{display:block}
      t:"Eating habits built in childhood often carry into adulthood. What you start now can support your child's health for years."}
   ];
   var ov=document.getElementById('lbov'), body=document.getElementById('lbbody'), btn=document.querySelector('[data-open-lb]'), i=0, ans=[], timer;
-  function setUnlocked(){
+  var MS=15*60*1000, tk;
+  function fmt(t){ t=Math.max(0,Math.ceil(t/1000)); var m=Math.floor(t/60), x=t%60; return (m<10?'0':'')+m+':'+(x<10?'0':'')+x; }
+  function expire(){
+    clearInterval(tk); document.body.classList.remove('unlocked');
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.removeAttribute('data-coupon'); });
+    document.querySelectorAll('[data-cd]').forEach(function(e){ e.textContent='expired'; });
+  }
+  function setUnlocked(end){
     document.body.classList.add('unlocked');
     document.querySelectorAll('[data-checkout]').forEach(function(a){ a.setAttribute('data-coupon',CODE); });
+    clearInterval(tk);
+    var run=function(){ var left=end-Date.now(); if(left<=0) return expire(); document.querySelectorAll('[data-cd]').forEach(function(e){ e.textContent=fmt(left); }); };
+    run(); tk=setInterval(run,1000);
   }
-  try{ if(localStorage.getItem(KEY)) setUnlocked(); }catch(e){}
+  try{ var sv=+localStorage.getItem(KEY); if(sv>Date.now()) setUnlocked(sv); }catch(e){}
   function prog(){ var h='<div class="prog">'; for(var k=0;k<Q.length;k++) h+='<i class="'+(k<=i?'on':'')+'"></i>'; return h+'</div>'; }
   function show(){
     clearTimeout(timer);
@@ -524,11 +536,11 @@ body.unlocked .unlocked-bar{display:block}
   }
   function confetti(){ var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">'; for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>'; return c+'</div>'; }
   function boxDone(){
-    try{ localStorage.setItem(KEY,'1'); }catch(e){}
-    setUnlocked();
-    body.innerHTML=confetti()+'<div class="done"><span class="kicker">lunchbox complete</span><h3>Congratulations for taking care of the one you love.</h3><p>You packed a lunchbox your child can enjoy. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><button type="button" class="btn btn-w" id="gopath">SHOW MY FAMILY PATH</button></div>';
+    var end=Date.now()+MS; try{ localStorage.setItem(KEY,String(end)); }catch(e){}
+    body.innerHTML=confetti()+'<div class="done"><span class="kicker">lunchbox complete</span><h3>Congratulations for taking care of the one you love.</h3><p>You packed a lunchbox your child can enjoy. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><div class="timer">Your code expires in <b data-cd>15:00</b></div><button type="button" class="btn btn-w" id="gopath">SHOW MY FAMILY PATH</button></div>';
     document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
     document.getElementById('gopath').onclick=building;
+    setUnlocked(end);
   }
   function building(){
     var steps=["Reading your answers","Matching recipes your child will like","Planning your first week","Drawing your path"], n=0;
@@ -555,7 +567,7 @@ body.unlocked .unlocked-bar{display:block}
     var h='<div class="done"><span class="kicker">your family path</span><h3>Follow this path, one step at a time</h3></div><ol class="trail">';
     stops.forEach(function(st,k){ h+='<li style="animation-delay:'+(k*.25)+'s"><span class="pin">'+(k+1)+'</span><img src="/kids/img/'+st.img+'.webp" alt="" width="600" height="777"><div><b>'+st.t+'</b><p>'+st.d+'</p></div></li>'; });
     h+='<li class="goal" style="animation-delay:'+(stops.length*.25)+'s"><span class="pin">\u2713</span><div><b>Calmer meals, together</b><p>Everything for this path is inside the kit.</p></div></li></ol>';
-    h+='<div class="done"><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">GET THE KIT WITH MY DISCOUNT</a><p class="mini">Educational information only, not medical advice. Always follow your child\u2019s pediatrician.</p></div>';
+    h+='<div class="done"><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><div class="timer">Expires in <b data-cd></b></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">GET THE KIT WITH MY DISCOUNT</a><p class="mini">Educational information only, not medical advice. Always follow your child\u2019s pediatrician.</p></div>';
     body.innerHTML=h;
     document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
     body.parentNode.scrollTop=0;
