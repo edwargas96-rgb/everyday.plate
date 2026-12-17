@@ -142,6 +142,26 @@ footer{background:var(--navy);color:#B9C4D6;padding:30px 0;font-size:.8rem}foote
 @keyframes fall{to{transform:translateY(520px) rotate(540deg);opacity:0}}
 .unlocked-bar{display:none;background:var(--tomato);color:#fff;text-align:center;font-weight:700;font-size:.85rem;padding:8px 12px}
 body.unlocked .unlocked-bar{display:block}
+
+.box{max-height:92vh;overflow-y:auto}
+.opt.picked{border-color:var(--tomato);background:#FFF1EE}
+.mid{text-align:center;padding:6px 0}
+.spin{width:38px;height:38px;border:4px solid #E8EEF9;border-top-color:var(--tomato);border-radius:50%;margin:6px auto 12px;animation:sp 1s linear infinite}.spin.big{width:54px;height:54px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.fb{font-family:var(--hand);color:var(--tomato);font-size:1.45rem;line-height:1.2;margin:0 0 14px}
+.tip{background:var(--sky);border-radius:14px;padding:12px 14px;text-align:left;font-size:.9rem;color:var(--navy)}
+.tip b{display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.bar{height:4px;background:#E8EEF9;border-radius:4px;margin:16px 0 12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--tomato);animation:fill 7s linear forwards}
+@keyframes fill{to{width:100%}}
+.next{background:none;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer}
+.bsteps{list-style:none;padding:0;margin:10px auto 0;text-align:left;max-width:280px;font-size:.92rem;color:#A0A8B5}
+.bsteps li{padding:5px 0 5px 26px;position:relative}
+.bsteps li:before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;border:2px solid #D5DCE7}
+.bsteps li.on{color:var(--navy);font-weight:700}.bsteps li.ok{color:var(--navy)}
+.bsteps li.ok:before{background:#5CC28A;border-color:#5CC28A}
+.plan{text-align:left;padding-left:0;list-style:none;margin:0 0 14px;font-size:.88rem;color:var(--ink)}
+.plan li{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.plan b{display:block;color:var(--tomato);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -401,14 +421,26 @@ body.unlocked .unlocked-bar{display:block}
 (function(){
   var CODE='LUNCHBOX', KEY='epk_lunchbox';
   var Q=[
-    {q:"When your child is hungry after school, what do they reach for first?",o:["Chips or crackers","Cookies or candy","Juice or soda","Whatever is in the pantry"],e:"So normal. Kids grab what's easy."},
-    {q:"What usually comes back in the lunchbox uneaten?",o:["The veggies","The sandwich","Almost everything","Nothing, it's the snacks I worry about"],e:"That lunchbox tells you a lot."},
-    {q:"How do school mornings go at your house?",o:["Rushed, every single day","They skip breakfast","It depends on the day","Pretty calm"],e:"Mornings are hard for every family."},
-    {q:"Since the doctor's visit, what weighs on you the most?",o:["Not knowing what to pack","Saying \"no\" all the time","My child feeling different","Getting it wrong"],e:"You're not alone in feeling this."},
-    {q:"How often do you end up making two different meals?",o:["Almost every day","A few times a week","Rarely","I'd love to stop doing it"],e:"One family dinner is easier for everyone."},
-    {q:"What would make you feel this is going well?",o:["My child eats with us, happily","They feel normal at school","I feel confident about meals","Less arguing about food"],e:"That's exactly what this kit is for."}
+    {q:"When your child is hungry after school, what do they reach for first?",o:["Chips or crackers","Cookies or candy","Juice or soda","Whatever is in the pantry"],
+     f:["Crunchy and salty is the classic after-school craving.","A sweet tooth after a long school day is very common.","Lots of kids drink their snacks without noticing.","Kids eat what's easiest to grab. That's good news: you decide what's in the pantry."],
+     t:"Kids are much more likely to try a food they helped choose or prepare. Small jobs in the kitchen go a long way."},
+    {q:"What usually comes back in the lunchbox uneaten?",o:["The veggies","The sandwich","Almost everything","Nothing, it's the snacks I worry about"],
+     f:["Veggies coming home is the number one lunchbox story.","A soggy sandwich at noon is a tough sell.","When everything comes back, it's usually the format, not the food.","An empty lunchbox is a great place to start from."],
+     t:"Many children need to see a new food again and again before they accept it. Offering it calmly, without pressure, really helps."},
+    {q:"How do school mornings go at your house?",o:["Rushed, every single day","They skip breakfast","It depends on the day","Pretty calm"],
+     f:["Rushed mornings are the reality for most families.","Skipping breakfast is very common in school-age kids.","Some days just run away from you.","A calm morning is a great base to build on."],
+     t:"A breakfast with some protein and fiber can help kids feel full and focused until lunch. It doesn't have to take more than 5 minutes."},
+    {q:"Since the doctor's visit, what weighs on you the most?",o:["Not knowing what to pack","Saying \"no\" all the time","My child feeling different","Getting it wrong"],
+     f:["Not knowing where to start is the most common feeling after that visit.","Nobody wants food to become a daily battle.","Wanting your child to feel normal shows how much you care.","Worrying about getting it wrong means you're taking it seriously."],
+     t:"Prediabetes in kids has become common in the U.S., and pediatricians often recommend simple changes the whole family makes together."},
+    {q:"How often do you end up making two different meals?",o:["Almost every day","A few times a week","Rarely","I'd love to stop doing it"],
+     f:["Cooking twice every night is exhausting.","Even a few times a week adds up.","You've already found what works for your table.","You can. One family dinner is the goal of this kit."],
+     t:"When the whole family eats the same meal, kids don't feel singled out, and the new habits are much more likely to stick."},
+    {q:"What would make you feel this is going well?",o:["My child eats with us, happily","They feel normal at school","I feel confident about meals","Less arguing about food"],
+     f:["Happy family dinners are the heart of this kit.","Fitting in at school matters so much at this age.","Confidence comes from having a plan you trust.","Calmer meals are possible, step by step."],
+     t:"Eating habits built in childhood often carry into adulthood. What you start now can support your child's health for years."}
   ];
-  var ov=document.getElementById('lbov'), body=document.getElementById('lbbody'), btn=document.querySelector('[data-open-lb]'), i=0, ans=[];
+  var ov=document.getElementById('lbov'), body=document.getElementById('lbbody'), btn=document.querySelector('[data-open-lb]'), i=0, ans=[], timer;
   function setUnlocked(){
     document.body.classList.add('unlocked');
     document.querySelectorAll('[data-checkout]').forEach(function(a){ a.setAttribute('data-coupon',CODE); });
@@ -416,26 +448,55 @@ body.unlocked .unlocked-bar{display:block}
   try{ if(localStorage.getItem(KEY)) setUnlocked(); }catch(e){}
   function prog(){ var h='<div class="prog">'; for(var k=0;k<Q.length;k++) h+='<i class="'+(k<=i?'on':'')+'"></i>'; return h+'</div>'; }
   function show(){
-    if(i>=Q.length) return finish();
+    clearTimeout(timer);
+    if(i>=Q.length) return building();
     var x=Q[i], h=prog()+'<div class="qn">QUESTION '+(i+1)+' OF '+Q.length+'</div><h3>'+x.q+'</h3><div class="opts">';
     x.o.forEach(function(t,k){ h+='<button type="button" class="opt" data-k="'+k+'">'+t+'</button>'; });
-    body.innerHTML=h+'</div><p class="echo" id="echo"></p>';
+    body.innerHTML=h+'</div>';
     body.querySelectorAll('.opt').forEach(function(b){ b.onclick=function(){
-      ans.push(+b.dataset.k); body.querySelectorAll('.opt').forEach(function(o){o.disabled=true;});
-      b.style.borderColor='var(--tomato)'; document.getElementById('echo').textContent=x.e;
-      setTimeout(function(){ i++; show(); },900);
+      var k=+b.dataset.k; ans[i]=k; body.querySelectorAll('.opt').forEach(function(o){o.disabled=true;});
+      b.classList.add('picked'); setTimeout(function(){ between(x,k); },500);
     };});
+  }
+  function between(x,k){
+    var last=(i===Q.length-1);
+    body.innerHTML=prog()+'<div class="mid"><div class="spin"></div><p class="fb">'+x.f[k]+'</p><div class="tip"><b>Did you know?</b><span>'+x.t+'</span></div><div class="bar"><i></i></div><button type="button" class="next">'+(last?'Build my plan':'Next question')+'</button></div>';
+    var go=function(){ i++; show(); };
+    body.querySelector('.next').onclick=go;
+    timer=setTimeout(go,7000);
+  }
+  function building(){
+    var steps=["Reading your answers","Matching recipes your child will like","Planning your first week","Packing your lunchbox"], n=0;
+    body.innerHTML='<div class="mid build"><div class="spin big"></div><h3>Creating your family plan…</h3><ul class="bsteps">'+steps.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul></div>';
+    var lis=body.querySelectorAll('.bsteps li');
+    (function tick(){ if(n>0) lis[n-1].className='ok'; if(n<lis.length){ lis[n].className='on'; n++; timer=setTimeout(tick,1100); } else timer=setTimeout(finish,700); })();
+  }
+  function plan(){
+    var a=ans, start, shop, then;
+    start=[ "Start with the 'Start Here: Your First 7 Days' guide and pack Day 1's lunch tonight.",
+            "Start by agreeing on 3 'yes' snacks with your child, so you say yes more than no.",
+            "Start by serving one family dinner this week that everyone eats, no special plate.",
+            "Start small: one swap this week, not ten. Day 1 of the kit shows you which one." ][a[3]||0];
+    shop=[ "Take your child shopping with the grocery list and let them pick a crunchy swap for chips, like popcorn or whole-grain crackers with cheese.",
+           "Take your child shopping and let them choose 2 fruits for 'sweet snack' time at home.",
+           "Take your child shopping and let them pick a fun water bottle and a fruit to flavor their water.",
+           "Take your child shopping and let them fill one 'grab-and-go' shelf for after school." ][a[0]||0];
+    then=[ a[2]===1||a[2]===0 ? "Then prep 2 grab-and-go breakfasts on Sunday so rushed mornings get easier." : "Then try one recipe from the kit's 15-minute breakfasts this week.",
+           a[1]===0 ? "Pack veggies inside the meal (like quesadilla wraps) instead of on the side." : a[1]===2 ? "Try a lunchbox your child helps assemble the night before." : "Use tonight's dinner as tomorrow's lunchbox to save time." ];
+    return [start,shop].concat(then);
   }
   function finish(){
     try{ localStorage.setItem(KEY,'1'); }catch(e){}
     setUnlocked();
     var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">';
     for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>';
-    body.innerHTML=c+'</div><div class="done"><span class="kicker">your lunchbox is open</span><h3>You clearly care a lot about getting this right.</h3><p>The kit gives you a ready plan, food your child will actually eat and one family dinner for everyone. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">USE MY DISCOUNT</a><p class="mini">Educational information only, not medical advice.</p></div>';
+    var labels=['Start here','Shop together','This week','At school'], pl=plan(), li='';
+    pl.forEach(function(t,k){ li+='<li><b>'+labels[k]+'</b>'+t+'</li>'; });
+    body.innerHTML=c+'</div><div class="done"><span class="kicker">your plan is ready</span><h3>Congratulations for taking care of the one you love.</h3><p>Here is your family&rsquo;s starting plan, based on your answers:</p><ol class="plan">'+li+'</ol><p>The full kit gives you every recipe, list and guide for this plan. Your lunchbox discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">USE MY DISCOUNT</a><p class="mini">Educational information only, not medical advice. Always follow your child\'s pediatrician.</p></div>';
     document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
   }
-  function open(){ btn.classList.add('open'); setTimeout(function(){ i=0; ans=[]; if(document.body.classList.contains('unlocked')){ i=Q.length; } show(); ov.classList.add('on'); document.body.style.overflow='hidden'; },350); }
-  function close(){ ov.classList.remove('on'); btn.classList.remove('open'); document.body.style.overflow=''; }
+  function open(){ btn.classList.add('open'); setTimeout(function(){ i=0; ans=[]; show(); ov.classList.add('on'); document.body.style.overflow='hidden'; },350); }
+  function close(){ clearTimeout(timer); ov.classList.remove('on'); btn.classList.remove('open'); document.body.style.overflow=''; }
   btn.onclick=open;
   document.querySelector('[data-close-lb]').onclick=close;
   ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
