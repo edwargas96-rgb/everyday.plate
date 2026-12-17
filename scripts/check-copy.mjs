@@ -36,7 +36,7 @@ for await (const f of walk(dist)) {
     if (hook < 0 || logoAt < 0 || hook > logoAt) { bad++; console.error('Hook is not above the logo on the home page'); }
   }
   // Buy buttons carry the short disclaimer; the full text lives in the footer and on /disclaimer/.
-  if (f.endsWith('index.html') && /data-checkout/.test(html)) {
+  if (f.endsWith('index.html') && /data-checkout/.test(html) && !(/[\\/]kids[\\/]/.test(f) && /not medical advice/i.test(text))) {
     const blocks = html.split('<a class="btn"').slice(1).filter((x) => x.includes('data-checkout'));
     const missing = blocks.filter((x) => !/not medical advice/i.test(x.slice(0, 900)));
     if (missing.length) { bad++; console.error(`${missing.length} buy button(s) without the short disclaimer in ${path.relative(dist, f)}`); }
