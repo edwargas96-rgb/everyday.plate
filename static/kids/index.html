@@ -188,6 +188,12 @@ body.unlocked .unlocked-bar{display:block}
 .trail b{display:block;color:var(--navy);font-family:var(--serif);font-weight:500}
 .trail p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.35}
 .trail .goal .pin{background:#5CC28A}
+
+.offer li{display:flex;align-items:center;gap:8px}
+.offer li .vn{flex:1}
+.offer li .vp{font-weight:700;color:#8a94a6;text-decoration:line-through;white-space:nowrap}
+.vtot{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed #cfd8ea;margin-top:10px;padding-top:10px;font-weight:700}
+.vtot s{color:#C2362B;font-size:1.15rem}
 </style>
 </head>
 <body>
@@ -236,29 +242,6 @@ body.unlocked .unlocked-bar{display:block}
 
 
 <!-- LUNCHBOX GAME -->
-<section class="lb-sec" id="lunchbox">
-  <div class="wrap">
-    <span class="kicker">a little surprise</span>
-    <h2>Open the lunchbox, unlock your discount</h2>
-    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
-    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
-      <svg viewBox="0 0 240 190" aria-hidden="true">
-        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
-        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
-        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
-        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
-        <g class="lid">
-          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
-          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
-        </g>
-        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
-        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
-      </svg>
-    </button>
-    <span class="lb-hint">Tap the lunchbox</span>
-  </div>
-</section>
-
 <!-- WHAT'S INSIDE -->
 <section>
   <div class="wrap">
@@ -348,18 +331,20 @@ body.unlocked .unlocked-bar{display:block}
     <div class="center"><span class="kicker">everything you get today</span><h2>The Everyday Plate Kids</h2><span class="rule"></span></div>
     <div class="offer">
       <ul>
-        <li><svg class="ck"><use href="#ck"/></svg>Start Here: Your First 7 Days</li>
-        <li><svg class="ck"><use href="#ck"/></svg>4-Week Family Meal Plan</li>
-        <li><svg class="ck"><use href="#ck"/></svg>60 Kid-Approved Recipes</li>
-        <li><svg class="ck"><use href="#ck"/></svg>Weekly Grocery Lists</li>
-        <li><svg class="ck"><use href="#ck"/></svg>40 Picky-Eater Swap Cards</li>
-        <li><svg class="ck"><use href="#ck"/></svg>Pediatrician, talk and party guides</li>
-        <li><svg class="ck"><use href="#ck"/></svg>Caregiver sheet + Fridge Planner</li>
-        <li><svg class="ck"><use href="#ck"/></svg>Bonus: School Cafeteria Guide</li>
-        <li><svg class="ck"><use href="#ck"/></svg>Bonus: Lunchbox Ideas Cards</li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Start Here: Your First 7 Days</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">4-Week Family Meal Plan</span><span class="vp">$9</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">60 Kid-Approved Recipes</span><span class="vp">$12</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Weekly Grocery Lists</span><span class="vp">$5</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">40 Picky-Eater Swap Cards</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Pediatrician, talk and party guides</span><span class="vp">$9</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Caregiver sheet + Fridge Planner</span><span class="vp">$5</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Bonus: School Cafeteria Guide</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Bonus: Lunchbox Ideas Cards</span><span class="vp">$5</span></li>
       </ul>
+      <div class="vtot"><span>Total value</span><s>$66</s></div>
       <div class="center">
-        <div class="price"><s>$[FULL]</s>$[PRICE]</div>
+        <p class="mini" style="margin:10px 0 0">Today, everything for</p>
+        <div class="price">$[PRICE]</div>
         <p class="mini" style="margin-top:6px">One-time payment · Lifetime access</p>
         <div class="buy" style="margin-top:12px">
           <a class="btn" href="#" data-checkout>GET INSTANT ACCESS</a>
@@ -370,6 +355,30 @@ body.unlocked .unlocked-bar{display:block}
     <div class="guar"><div class="seal"><b>7</b>DAY<br>GUARANTEE</div><p><b>Try it for 7 days.</b> If the kit isn't a good fit for your family, email us within 7 days for a full refund.</p></div>
   </div>
 </section>
+
+<section class="lb-sec" id="lunchbox">
+  <div class="wrap">
+    <span class="kicker">a little surprise</span>
+    <h2>Open the lunchbox, unlock your discount</h2>
+    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
+    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
+      <svg viewBox="0 0 240 190" aria-hidden="true">
+        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
+        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
+        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
+        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
+        <g class="lid">
+          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
+          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
+        </g>
+        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
+      </svg>
+    </button>
+    <span class="lb-hint">Tap the lunchbox</span>
+  </div>
+</section>
+
 
 <!-- FAQ -->
 <section class="alt">
