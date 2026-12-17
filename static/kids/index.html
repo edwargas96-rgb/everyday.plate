@@ -104,11 +104,48 @@ footer{background:var(--navy);color:#B9C4D6;padding:30px 0;font-size:.8rem}foote
   .car .it{width:72vw;max-width:280px}.car.inside-car .it{width:44vw;max-width:170px}.car.quotes .it{width:80vw}
   .rd{grid-template-columns:84px 1fr;padding:16px}
 }
+
+/* lunchbox game */
+.lb-sec{background:var(--navy);color:#E2E6ED;text-align:center}
+.lb-sec h2{color:#fff}.lb-sec .kicker{color:#FFB4A8}
+.lb-sec p{color:#C9D3E3;max-width:520px;margin:0 auto 18px;font-size:.95rem}
+.lbx{background:none;border:0;cursor:pointer;padding:0;display:block;margin:8px auto 0;width:220px;-webkit-tap-highlight-color:transparent}
+.lbx svg{width:100%;height:auto;display:block;overflow:visible}
+.lbx .lid{transform-origin:30px 70px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.lbx:hover .lid{transform:rotate(-8deg)}
+.lbx.open .lid{transform:rotate(-38deg)}
+.lbx{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.lb-hint{display:inline-block;margin-top:10px;font-weight:700;color:#fff;font-size:.9rem;border-bottom:2px solid var(--tomato)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(23,43,77,.35);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.box{position:relative;width:100%;max-width:420px;background:#fff;border-radius:26px;border:6px solid var(--blue);box-shadow:0 24px 60px rgba(0,0,0,.25);padding:22px 20px 20px;animation:pop .35s cubic-bezier(.3,1.4,.5,1)}
+.box:before{content:"";position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:90px;height:18px;border:6px solid var(--blue);border-bottom:0;border-radius:14px 14px 0 0;background:transparent}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.x{position:absolute;right:10px;top:8px;background:none;border:0;font-size:1.6rem;color:var(--muted);cursor:pointer;line-height:1}
+.prog{display:flex;gap:5px;margin:4px 0 14px}.prog i{flex:1;height:5px;border-radius:5px;background:#E8EEF9}.prog i.on{background:var(--tomato)}
+.qn{font-size:.75rem;font-weight:700;color:var(--tomato);letter-spacing:.06em}
+.box h3{font-size:1.15rem;margin:4px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;background:var(--cream);border:2px solid var(--line);border-radius:14px;padding:11px 14px;font:inherit;font-weight:600;color:var(--navy);cursor:pointer;font-size:.92rem}
+.opt:hover,.opt:focus-visible{border-color:var(--blue)}
+.echo{font-family:var(--hand);color:var(--tomato);font-size:1.25rem;min-height:1.5em;margin:10px 0 0;text-align:center}
+.done{text-align:center}
+.done p{font-size:.92rem;color:var(--muted)}
+.code{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto;padding:12px;border:2px dashed var(--tomato);border-radius:14px;max-width:280px}
+.code b{font-size:1.5rem;letter-spacing:.12em;color:var(--navy)}
+.copy{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer;font-size:.8rem}
+.conf{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:20px}
+.conf span{position:absolute;top:-10px;width:8px;height:12px;border-radius:2px;animation:fall 1.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(520px) rotate(540deg);opacity:0}}
+.unlocked-bar{display:none;background:var(--tomato);color:#fff;text-align:center;font-weight:700;font-size:.85rem;padding:8px 12px}
+body.unlocked .unlocked-bar{display:block}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><symbol id="ck" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#C2362B"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
 
+<div class="unlocked-bar">Your lunchbox discount is applied: code <span data-code>LUNCHBOX</span></div>
 <div class="topbar"><div class="wrap"><span class="brand">The Everyday Plate <i>Kids</i></span></div></div>
 
 <!-- HERO -->
@@ -146,6 +183,31 @@ footer{background:var(--navy);color:#B9C4D6;padding:30px 0;font-size:.8rem}foote
       <div class="it"><div class="slot">[RECIPE PAGE]</div></div>
     </div></div>
     <p class="center" style="color:var(--muted);font-size:.9rem;margin-top:8px">Every recipe: prep time, simple steps and a <b style="color:var(--navy)">Tomorrow's Lunchbox</b> idea.</p>
+  </div>
+</section>
+
+
+<!-- LUNCHBOX GAME -->
+<section class="lb-sec" id="lunchbox">
+  <div class="wrap">
+    <span class="kicker">a little surprise</span>
+    <h2>Open the lunchbox, unlock your discount</h2>
+    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
+    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
+      <svg viewBox="0 0 240 190" aria-hidden="true">
+        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
+        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
+        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
+        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
+        <g class="lid">
+          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
+          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
+        </g>
+        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
+      </svg>
+    </button>
+    <span class="lb-hint">Tap the lunchbox</span>
   </div>
 </section>
 
@@ -320,6 +382,65 @@ footer{background:var(--navy);color:#B9C4D6;padding:30px 0;font-size:.8rem}foote
       requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
+  });
+})();
+</script>
+
+<div class="ov" id="lbov" role="dialog" aria-modal="true" aria-label="Lunchbox quiz">
+  <div class="box">
+    <button class="x" type="button" aria-label="Close" data-close-lb>&times;</button>
+    <div id="lbbody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var CODE='LUNCHBOX', KEY='epk_lunchbox';
+  var Q=[
+    {q:"When your child is hungry after school, what do they reach for first?",o:["Chips or crackers","Cookies or candy","Juice or soda","Whatever is in the pantry"],e:"So normal. Kids grab what's easy."},
+    {q:"What usually comes back in the lunchbox uneaten?",o:["The veggies","The sandwich","Almost everything","Nothing, it's the snacks I worry about"],e:"That lunchbox tells you a lot."},
+    {q:"How do school mornings go at your house?",o:["Rushed, every single day","They skip breakfast","It depends on the day","Pretty calm"],e:"Mornings are hard for every family."},
+    {q:"Since the doctor's visit, what weighs on you the most?",o:["Not knowing what to pack","Saying \"no\" all the time","My child feeling different","Getting it wrong"],e:"You're not alone in feeling this."},
+    {q:"How often do you end up making two different meals?",o:["Almost every day","A few times a week","Rarely","I'd love to stop doing it"],e:"One family dinner is easier for everyone."},
+    {q:"What would make you feel this is going well?",o:["My child eats with us, happily","They feel normal at school","I feel confident about meals","Less arguing about food"],e:"That's exactly what this kit is for."}
+  ];
+  var ov=document.getElementById('lbov'), body=document.getElementById('lbbody'), btn=document.querySelector('[data-open-lb]'), i=0, ans=[];
+  function setUnlocked(){
+    document.body.classList.add('unlocked');
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.setAttribute('data-coupon',CODE); });
+  }
+  try{ if(localStorage.getItem(KEY)) setUnlocked(); }catch(e){}
+  function prog(){ var h='<div class="prog">'; for(var k=0;k<Q.length;k++) h+='<i class="'+(k<=i?'on':'')+'"></i>'; return h+'</div>'; }
+  function show(){
+    if(i>=Q.length) return finish();
+    var x=Q[i], h=prog()+'<div class="qn">QUESTION '+(i+1)+' OF '+Q.length+'</div><h3>'+x.q+'</h3><div class="opts">';
+    x.o.forEach(function(t,k){ h+='<button type="button" class="opt" data-k="'+k+'">'+t+'</button>'; });
+    body.innerHTML=h+'</div><p class="echo" id="echo"></p>';
+    body.querySelectorAll('.opt').forEach(function(b){ b.onclick=function(){
+      ans.push(+b.dataset.k); body.querySelectorAll('.opt').forEach(function(o){o.disabled=true;});
+      b.style.borderColor='var(--tomato)'; document.getElementById('echo').textContent=x.e;
+      setTimeout(function(){ i++; show(); },900);
+    };});
+  }
+  function finish(){
+    try{ localStorage.setItem(KEY,'1'); }catch(e){}
+    setUnlocked();
+    var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">';
+    for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>';
+    body.innerHTML=c+'</div><div class="done"><span class="kicker">your lunchbox is open</span><h3>You clearly care a lot about getting this right.</h3><p>The kit gives you a ready plan, food your child will actually eat and one family dinner for everyone. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">USE MY DISCOUNT</a><p class="mini">Educational information only, not medical advice.</p></div>';
+    document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
+  }
+  function open(){ btn.classList.add('open'); setTimeout(function(){ i=0; ans=[]; if(document.body.classList.contains('unlocked')){ i=Q.length; } show(); ov.classList.add('on'); document.body.style.overflow='hidden'; },350); }
+  function close(){ ov.classList.remove('on'); btn.classList.remove('open'); document.body.style.overflow=''; }
+  btn.onclick=open;
+  document.querySelector('[data-close-lb]').onclick=close;
+  ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  // checkout links: add the coupon when unlocked (destination still to be set)
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-checkout]'); if(!a) return;
+    var href=a.getAttribute('href'); if(!href||href==='#'){ e.preventDefault(); return; }
+    var c=a.getAttribute('data-coupon'); if(c){ e.preventDefault(); location.href=href+(href.indexOf('?')<0?'?':'&')+'coupon='+encodeURIComponent(c); }
   });
 })();
 </script>
