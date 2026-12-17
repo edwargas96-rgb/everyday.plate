@@ -162,6 +162,32 @@ body.unlocked .unlocked-bar{display:block}
 .plan{text-align:left;padding-left:0;list-style:none;margin:0 0 14px;font-size:.88rem;color:var(--ink)}
 .plan li{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
 .plan b{display:block;color:var(--tomato);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+
+.pk-sub{font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.idot{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--blue);color:#fff;font:700 .7rem/1 var(--sans);border:0;padding:0;vertical-align:middle}
+.pk-box{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--blue);padding:8px;border-radius:18px;box-shadow:inset 0 -4px 0 var(--blue-d)}
+.pk-slot{aspect-ratio:1;background:#DCE7FB;border-radius:10px;overflow:hidden;border:2px dashed #A9C4FF}
+.pk-slot.in{border:0;animation:pop .3s}
+.pk-slot img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-count{text-align:center;font-weight:700;color:var(--navy);font-size:.85rem;margin:8px 0}
+.pk-tray{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pk-item{position:relative;text-align:center;font-size:.72rem;color:var(--navy);font-weight:600;line-height:1.2}
+.pk-food{display:block;width:100%;padding:0;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;margin-bottom:3px}
+.pk-food img{width:100%;height:auto;display:block}
+.pk-item .idot{position:absolute;top:4px;right:4px;cursor:pointer;box-shadow:0 0 0 2px #fff}
+.pk-item.used .pk-food{opacity:.3;filter:grayscale(1)}
+.pk-recipe{position:absolute;inset:0;background:#fff;border-radius:20px;padding:34px 10px 10px;overflow-y:auto;z-index:2}
+.pk-recipe img{width:100%;height:auto;display:block;border-radius:10px}
+.btn-w{width:100%;border:0;cursor:pointer;font:inherit;font-weight:700}
+.trail{list-style:none;padding:0 0 0 6px;margin:10px 0 14px;position:relative}
+.trail:before{content:"";position:absolute;left:21px;top:16px;bottom:16px;border-left:3px dashed var(--tomato)}
+.trail li{position:relative;display:flex;gap:10px;align-items:center;padding:0 0 14px 44px;opacity:0;animation:tin .5s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.trail .pin{position:absolute;left:2px;top:50%;margin-top:-17px;width:34px;height:34px;border-radius:50%;background:var(--tomato);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff}
+.trail img{width:58px;height:auto;border-radius:6px;flex:none;box-shadow:0 3px 8px rgba(23,43,77,.15)}
+.trail b{display:block;color:var(--navy);font-family:var(--serif);font-weight:500}
+.trail p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.35}
+.trail .goal .pin{background:#5CC28A}
 </style>
 </head>
 <body>
@@ -449,7 +475,7 @@ body.unlocked .unlocked-bar{display:block}
   function prog(){ var h='<div class="prog">'; for(var k=0;k<Q.length;k++) h+='<i class="'+(k<=i?'on':'')+'"></i>'; return h+'</div>'; }
   function show(){
     clearTimeout(timer);
-    if(i>=Q.length) return building();
+    if(i>=Q.length) return packBox();
     var x=Q[i], h=prog()+'<div class="qn">QUESTION '+(i+1)+' OF '+Q.length+'</div><h3>'+x.q+'</h3><div class="opts">';
     x.o.forEach(function(t,k){ h+='<button type="button" class="opt" data-k="'+k+'">'+t+'</button>'; });
     body.innerHTML=h+'</div>';
@@ -460,40 +486,70 @@ body.unlocked .unlocked-bar{display:block}
   }
   function between(x,k){
     var last=(i===Q.length-1);
-    body.innerHTML=prog()+'<div class="mid"><div class="spin"></div><p class="fb">'+x.f[k]+'</p><div class="tip"><b>Did you know?</b><span>'+x.t+'</span></div><div class="bar"><i></i></div><button type="button" class="next">'+(last?'Build my plan':'Next question')+'</button></div>';
+    body.innerHTML=prog()+'<div class="mid"><div class="spin"></div><p class="fb">'+x.f[k]+'</p><div class="tip"><b>Did you know?</b><span>'+x.t+'</span></div><div class="bar"><i></i></div><button type="button" class="next">'+(last?'Pack the lunchbox':'Next question')+'</button></div>';
     var go=function(){ i++; show(); };
     body.querySelector('.next').onclick=go;
     timer=setTimeout(go,7000);
   }
-  function building(){
-    var steps=["Reading your answers","Matching recipes your child will like","Planning your first week","Packing your lunchbox"], n=0;
-    body.innerHTML='<div class="mid build"><div class="spin big"></div><h3>Creating your family plan…</h3><ul class="bsteps">'+steps.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul></div>';
-    var lis=body.querySelectorAll('.bsteps li');
-    (function tick(){ if(n>0) lis[n-1].className='ok'; if(n<lis.length){ lis[n].className='on'; n++; timer=setTimeout(tick,1100); } else timer=setTimeout(finish,700); })();
+  var FOODS=[
+    {id:'pizza',n:'Mini pizza',r:'/kids/img/recipe-1.webp'},{id:'carrots',n:'Carrot sticks'},{id:'strawberries',n:'Strawberries'},
+    {id:'eggcups',n:'Broccoli egg cups',r:'/kids/img/recipe-2.webp'},{id:'grapes',n:'Grapes'},{id:'quesadilla',n:'Quesadilla',r:'/kids/img/recipe-3.webp'},
+    {id:'broccoli',n:'Broccoli'},{id:'apples',n:'Apple slices'},{id:'crackers',n:'Whole-grain crackers'}
+  ], packed=[];
+  function packBox(){
+    clearTimeout(timer); packed=[];
+    var h='<div class="qn">LAST STEP</div><h3>Pack tomorrow\u2019s lunchbox</h3><p class="pk-sub">Tap 6 foods to fill the lunchbox. Tap the <span class="idot">i</span> to see the recipe.</p><div class="pk-box" id="pkbox">';
+    for(var k=0;k<6;k++) h+='<div class="pk-slot" data-s="'+k+'"></div>';
+    h+='</div><div class="pk-count" id="pkc">0 of 6 packed</div><div class="pk-tray">';
+    FOODS.forEach(function(f){ h+='<div class="pk-item" data-id="'+f.id+'"><button type="button" class="pk-food" aria-label="Add '+f.n+'"><img src="/kids/img/f-'+f.id+'.webp" alt="" width="160" height="160"></button><span>'+f.n+'</span>'+(f.r?'<button type="button" class="idot" data-r="'+f.r+'" aria-label="See the '+f.n+' recipe">i</button>':'')+'</div>'; });
+    body.innerHTML=h+'</div><div class="pk-recipe" id="pkr" hidden><button type="button" class="x" id="pkrx" aria-label="Close recipe">&times;</button><img alt="Recipe page" id="pkri"></div>';
+    body.querySelectorAll('.pk-food').forEach(function(bt){ bt.onclick=function(){
+      var it=bt.parentNode, id=it.dataset.id; if(it.classList.contains('used')||packed.length>=6) return;
+      packed.push(id); it.classList.add('used');
+      var slot=body.querySelector('.pk-slot[data-s="'+(packed.length-1)+'"]'); slot.innerHTML='<img src="/kids/img/f-'+id+'.webp" alt="">'; slot.classList.add('in');
+      document.getElementById('pkc').textContent=packed.length+' of 6 packed';
+      if(packed.length===6) setTimeout(boxDone,700);
+    };});
+    body.querySelectorAll('.idot[data-r]').forEach(function(d){ d.onclick=function(){ document.getElementById('pkri').src=d.dataset.r; document.getElementById('pkr').hidden=false; }; });
+    document.getElementById('pkrx').onclick=function(){ document.getElementById('pkr').hidden=true; };
   }
-  function plan(){
-    var a=ans, start, shop, then;
-    start=[ "Start with the 'Start Here: Your First 7 Days' guide and pack Day 1's lunch tonight.",
-            "Start by agreeing on 3 'yes' snacks with your child, so you say yes more than no.",
-            "Start by serving one family dinner this week that everyone eats, no special plate.",
-            "Start small: one swap this week, not ten. Day 1 of the kit shows you which one." ][a[3]||0];
-    shop=[ "Take your child shopping with the grocery list and let them pick a crunchy swap for chips, like popcorn or whole-grain crackers with cheese.",
-           "Take your child shopping and let them choose 2 fruits for 'sweet snack' time at home.",
-           "Take your child shopping and let them pick a fun water bottle and a fruit to flavor their water.",
-           "Take your child shopping and let them fill one 'grab-and-go' shelf for after school." ][a[0]||0];
-    then=[ a[2]===1||a[2]===0 ? "Then prep 2 grab-and-go breakfasts on Sunday so rushed mornings get easier." : "Then try one recipe from the kit's 15-minute breakfasts this week.",
-           a[1]===0 ? "Pack veggies inside the meal (like quesadilla wraps) instead of on the side." : a[1]===2 ? "Try a lunchbox your child helps assemble the night before." : "Use tonight's dinner as tomorrow's lunchbox to save time." ];
-    return [start,shop].concat(then);
-  }
-  function finish(){
+  function confetti(){ var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">'; for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>'; return c+'</div>'; }
+  function boxDone(){
     try{ localStorage.setItem(KEY,'1'); }catch(e){}
     setUnlocked();
-    var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">';
-    for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>';
-    var labels=['Start here','Shop together','This week','At school'], pl=plan(), li='';
-    pl.forEach(function(t,k){ li+='<li><b>'+labels[k]+'</b>'+t+'</li>'; });
-    body.innerHTML=c+'</div><div class="done"><span class="kicker">your plan is ready</span><h3>Congratulations for taking care of the one you love.</h3><p>Here is your family&rsquo;s starting plan, based on your answers:</p><ol class="plan">'+li+'</ol><p>The full kit gives you every recipe, list and guide for this plan. Your lunchbox discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">USE MY DISCOUNT</a><p class="mini">Educational information only, not medical advice. Always follow your child\'s pediatrician.</p></div>';
+    body.innerHTML=confetti()+'<div class="done"><span class="kicker">lunchbox complete</span><h3>Congratulations for taking care of the one you love.</h3><p>You packed a lunchbox your child can enjoy. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><button type="button" class="btn btn-w" id="gopath">SHOW MY FAMILY PATH</button></div>';
     document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
+    document.getElementById('gopath').onclick=building;
+  }
+  function building(){
+    var steps=["Reading your answers","Matching recipes your child will like","Planning your first week","Drawing your path"], n=0;
+    body.innerHTML='<div class="mid build"><div class="spin big"></div><h3>Creating your family plan\u2026</h3><ul class="bsteps">'+steps.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul></div>';
+    var lis=body.querySelectorAll('.bsteps li');
+    (function tick(){ if(n>0) lis[n-1].className='ok'; if(n<lis.length){ lis[n].className='on'; n++; timer=setTimeout(tick,1100); } else timer=setTimeout(trail,700); })();
+  }
+  function trail(){
+    var a=ans;
+    var start=[ "Open \u201cStart Here\u201d and pack Day 1\u2019s lunch tonight.",
+                "Agree on 3 \u201cyes\u201d snacks with your child, so you say yes more than no.",
+                "Serve one family dinner this week that everyone eats. No special plate.",
+                "Start small: one swap this week, not ten. Day 1 shows you which one." ][a[3]||0];
+    var shop=[ "Take your child shopping with this week\u2019s list. Let them pick a crunchy swap for chips, like popcorn or whole-grain crackers.",
+               "Take your child shopping and let them choose 2 fruits for sweet-snack time.",
+               "Take your child shopping and let them pick a fun water bottle and a fruit to flavor their water.",
+               "Take your child shopping and let them fill one grab-and-go shelf for after school." ][a[0]||0];
+    var cook=(a[2]===0||a[2]===1) ? "Make 2 grab-and-go breakfasts on Sunday, so rushed mornings get easier." : "Cook one of the 20 family dinners together this week.";
+    var school=a[1]===0 ? "Hide the veggies inside the meal, like the quesadilla wraps, instead of on the side." : (a[1]===2 ? "Let your child help pack tomorrow\u2019s lunchbox the night before." : "Turn tonight\u2019s dinner into tomorrow\u2019s lunchbox.");
+    var fifth = a[3]===2 ? {img:'cover-talking',t:'Talk it through',d:'Use the kind words for your child\u2019s age, so food never feels like a punishment.'}
+              : (a[4]===0||a[4]===3) ? {img:'cover-meal-plan',t:'One dinner for everyone',d:'Follow the 4-week plan and stop cooking two meals.'}
+              : {img:'cover-fridge-planner',t:'Put it on the fridge',d:'Fill in the weekly planner together, so everyone knows what\u2019s next.'};
+    var stops=[{img:'cover-start-here',t:'Start here',d:start},{img:'cover-grocery',t:'Shop together',d:shop},{img:'cover-recipes',t:'Cook this week',d:cook},{img:'bonus-lunchbox-ideas',t:'Pack for school',d:school},fifth];
+    var h='<div class="done"><span class="kicker">your family path</span><h3>Follow this path, one step at a time</h3></div><ol class="trail">';
+    stops.forEach(function(st,k){ h+='<li style="animation-delay:'+(k*.25)+'s"><span class="pin">'+(k+1)+'</span><img src="/kids/img/'+st.img+'.webp" alt="" width="600" height="777"><div><b>'+st.t+'</b><p>'+st.d+'</p></div></li>'; });
+    h+='<li class="goal" style="animation-delay:'+(stops.length*.25)+'s"><span class="pin">\u2713</span><div><b>Calmer meals, together</b><p>Everything for this path is inside the kit.</p></div></li></ol>';
+    h+='<div class="done"><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">GET THE KIT WITH MY DISCOUNT</a><p class="mini">Educational information only, not medical advice. Always follow your child\u2019s pediatrician.</p></div>';
+    body.innerHTML=h;
+    document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
+    body.parentNode.scrollTop=0;
   }
   function open(){ btn.classList.add('open'); setTimeout(function(){ i=0; ans=[]; show(); ov.classList.add('on'); document.body.style.overflow='hidden'; },350); }
   function close(){ clearTimeout(timer); ov.classList.remove('on'); btn.classList.remove('open'); document.body.style.overflow=''; }
