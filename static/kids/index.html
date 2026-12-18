@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Everyday Plate Kids · 60 School Lunch Recipes</title>
+<meta name="description" content="60 kid-approved recipes and a 4-week family meal plan for parents of kids ages 6 to 14 with prediabetes.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png">
+<style>
+@font-face{font-family:"Lora";font-weight:500;font-display:swap;src:url(/fonts/Lora-500.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400 700;font-display:swap;src:url(/fonts/SourceSans3.woff2) format("woff2")}
+@font-face{font-family:"Caveat";font-weight:600;font-display:swap;src:url(/fonts/Caveat-600.woff2) format("woff2")}
+:root{--navy:#172B4D;--blue:#2563EB;--blue-d:#1D4ED8;--sky:#DCE7FB;--cream:#FFFBF3;--cream2:#F8F0E1;--tomato:#C2362B;--ink:#242B36;--muted:#5E6673;--line:#EADFCB;
+--serif:"Lora",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--hand:"Caveat","Segoe Script",cursive}
+*{box-sizing:border-box}
+html{font-size:17px;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.55;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);line-height:1.18;margin:0 0 .45em}
+h1{font-size:clamp(1.6rem,5.4vw,2.6rem)}h2{font-size:clamp(1.4rem,4.2vw,1.95rem)}h3{font-size:1.02rem}
+p{margin:0 0 .9em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}.narrow{max-width:720px;margin:0 auto}.center{text-align:center}
+.kicker{font-family:var(--hand);font-size:1.45rem;color:var(--tomato);margin:0 0 2px;display:block}
+section{padding:46px 0}
+.alt{background:var(--cream2)}
+.rule{display:block;width:64px;height:3px;background:var(--tomato);border-radius:3px;margin:0 auto 18px}
+/* top bar */
+.topbar{padding:10px 0 0}
+.brand{font-family:var(--serif);font-size:.85rem;color:var(--navy);display:inline-flex;align-items:center;gap:6px}
+.brand i{font-style:normal;font-family:var(--hand);color:var(--tomato);font-size:1.15rem}
+/* hero */
+.hero{padding:14px 0 36px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center}
+.hero h1{margin-bottom:8px}
+.sub{font-size:.95rem;color:var(--muted);margin:0 0 16px;max-width:520px}
+.slot{background:#fff;border:2px dashed #D9CBB0;border-radius:18px;display:flex;align-items:center;justify-content:center;color:#B3A27F;font-weight:700;font-size:.8rem;text-align:center;padding:12px}
+.mock{aspect-ratio:1400/876;width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 14px 34px rgba(23,43,77,.14)}
+.bul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.bul li{display:flex;gap:8px;align-items:flex-start;font-weight:600;color:var(--navy);font-size:.9rem;line-height:1.3}
+.ck{flex:none;width:18px;height:18px;margin-top:1px}
+/* buttons */
+.buy{margin-top:20px;max-width:440px}
+.center .buy{margin-left:auto;margin-right:auto}
+.btn{display:block;text-align:center;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:.02em;padding:16px 22px;border-radius:999px;box-shadow:0 5px 0 var(--blue-d)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--blue-d)}
+.mini{font-size:.76rem;color:var(--muted);margin:10px 0 0;text-align:center}.mini a{color:inherit}
+/* inside grid */
+.inside{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.tile .cov{display:block;width:100%;height:auto;border-radius:10px;pointer-events:none}
+.tile .slot{aspect-ratio:3/4;border-radius:10px;font-size:.65rem;padding:6px}
+.tile b{font-family:var(--serif);font-weight:500;color:var(--navy);font-size:.9rem;line-height:1.25}
+.tile span{font-size:.78rem;color:var(--muted);line-height:1.35}
+.tile em{font-style:normal;color:var(--tomato);font-weight:700;font-size:.72rem;letter-spacing:.06em}
+/* carousel */
+.car{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab;margin:0 -18px;padding:6px 18px 14px}
+.car::-webkit-scrollbar{display:none}
+.track{display:flex;gap:16px;width:max-content}
+.car .it{flex:none;width:260px}
+.car.inside-car .it{width:170px}.inside-car .tile{height:100%}
+.car .it img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 8px 24px rgba(23,43,77,.12);pointer-events:none;user-select:none}
+.car .it .slot{aspect-ratio:3/4}
+.car.quotes .it{width:300px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;height:100%}
+.quote p{font-family:var(--serif);color:var(--navy);font-size:.98rem}
+.who{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.82rem}
+.who .slot{width:44px;height:44px;border-radius:50%;padding:0;font-size:.55rem}
+.bonus{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px}
+.bonus .cov{display:block;width:100%;height:auto;border-radius:10px;margin-bottom:10px;pointer-events:none}
+.bonus .slot{aspect-ratio:4/3;margin-bottom:10px}
+.bonus p{font-size:.85rem;color:var(--muted);margin:0}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--tomato);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.step p{margin:0;font-size:.88rem;color:var(--muted)}.step b{color:var(--navy)}
+/* rd */
+.rd{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.rd .slot{aspect-ratio:1/1;border-radius:50%;font-size:.6rem}
+.rd small{color:var(--muted)}
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fit div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.fit ul{margin:0;padding-left:18px;font-size:.9rem}.fit li{margin-bottom:4px}
+/* offer */
+.offer{background:#fff;border:2px solid var(--navy);border-radius:22px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.offer ul{list-style:none;padding:0;margin:0;columns:1;font-size:.9rem}
+.offer li{display:flex;gap:8px;margin-bottom:6px}
+.price{font-family:var(--serif);font-size:2.4rem;color:var(--navy);line-height:1}.price s{font-size:1.1rem;color:var(--muted);margin-right:8px}
+.guar{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border-radius:16px;background:var(--sky)}
+.seal{flex:none;width:78px;height:78px;border-radius:50%;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:.62rem;line-height:1.1;text-align:center}
+.seal b{font-size:1.5rem}
+.guar p{margin:0;font-size:.9rem}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:.93rem}details p{margin:8px 0 0;color:var(--muted);font-size:.88rem}
+footer{background:var(--navy);color:#B9C4D6;padding:30px 0;font-size:.8rem}footer a{color:#fff}
+@media(max-width:860px){.inside{grid-template-columns:repeat(3,1fr)}.faq{grid-template-columns:1fr}}
+@media(max-width:720px){
+  .hero{padding-top:8px}.hero-grid{grid-template-columns:1fr;gap:14px}
+  .hero-text{display:contents}.hero h1{order:1}.hero .sub{order:2;font-size:.85rem;margin-bottom:0}.mock{order:3}.hero .bul{order:4}.hero .buy{order:5;margin-top:4px}
+  .hero-grid{display:flex;flex-direction:column}
+  .inside{grid-template-columns:1fr 1fr}
+  .steps,.fit,.offer{grid-template-columns:1fr}.steps{gap:8px}.step{padding:10px 12px}
+  .car .it{width:72vw;max-width:280px}.car.inside-car .it{width:44vw;max-width:170px}.car.quotes .it{width:80vw}
+  .rd{grid-template-columns:84px 1fr;padding:16px}
+}
+
+/* lunchbox game */
+.lb-sec{background:var(--navy);color:#E2E6ED;text-align:center}
+.lb-sec h2{color:#fff}.lb-sec .kicker{color:#FFB4A8}
+.lb-sec p{color:#C9D3E3;max-width:520px;margin:0 auto 18px;font-size:.95rem}
+.lbx{background:none;border:0;cursor:pointer;padding:0;display:block;margin:8px auto 0;width:220px;-webkit-tap-highlight-color:transparent}
+.lbx svg{width:100%;height:auto;display:block;overflow:visible}
+.lbx .lid{transform-origin:30px 70px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.lbx:hover .lid{transform:rotate(-8deg)}
+.lbx.open .lid{transform:rotate(-38deg)}
+.lbx{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.lb-hint{display:inline-block;margin-top:10px;font-weight:700;color:#fff;font-size:.9rem;border-bottom:2px solid var(--tomato)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(23,43,77,.35);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.on{display:flex}
+.box{position:relative;width:100%;max-width:420px;background:#fff;border-radius:26px;border:6px solid var(--blue);box-shadow:0 24px 60px rgba(0,0,0,.25);padding:22px 20px 20px;animation:pop .35s cubic-bezier(.3,1.4,.5,1)}
+.box:before{content:"";position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:90px;height:18px;border:6px solid var(--blue);border-bottom:0;border-radius:14px 14px 0 0;background:transparent}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.x{position:absolute;right:10px;top:8px;background:none;border:0;font-size:1.6rem;color:var(--muted);cursor:pointer;line-height:1}
+.prog{display:flex;gap:5px;margin:4px 0 14px}.prog i{flex:1;height:5px;border-radius:5px;background:#E8EEF9}.prog i.on{background:var(--tomato)}
+.qn{font-size:.75rem;font-weight:700;color:var(--tomato);letter-spacing:.06em}
+.box h3{font-size:1.15rem;margin:4px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;background:var(--cream);border:2px solid var(--line);border-radius:14px;padding:11px 14px;font:inherit;font-weight:600;color:var(--navy);cursor:pointer;font-size:.92rem}
+.opt:hover,.opt:focus-visible{border-color:var(--blue)}
+.echo{font-family:var(--hand);color:var(--tomato);font-size:1.25rem;min-height:1.5em;margin:10px 0 0;text-align:center}
+.done{text-align:center}
+.done p{font-size:.92rem;color:var(--muted)}
+.code{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto;padding:12px;border:2px dashed var(--tomato);border-radius:14px;max-width:280px}
+.code b{font-size:1.5rem;letter-spacing:.12em;color:var(--navy)}
+.copy{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer;font-size:.8rem}
+.conf{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:20px}
+.conf span{position:absolute;top:-10px;width:8px;height:12px;border-radius:2px;animation:fall 1.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(520px) rotate(540deg);opacity:0}}
+.unlocked-bar{display:none;background:var(--tomato);color:#fff;text-align:center;font-weight:700;font-size:.85rem;padding:8px 12px}
+body.unlocked .unlocked-bar{display:block}
+
+.box{max-height:92vh;overflow-y:auto}
+.opt.picked{border-color:var(--tomato);background:#FFF1EE}
+.mid{text-align:center;padding:6px 0}
+.spin{width:38px;height:38px;border:4px solid #E8EEF9;border-top-color:var(--tomato);border-radius:50%;margin:6px auto 12px;animation:sp 1s linear infinite}.spin.big{width:54px;height:54px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.fb{font-family:var(--hand);color:var(--tomato);font-size:1.45rem;line-height:1.2;margin:0 0 14px}
+.tip{background:var(--sky);border-radius:14px;padding:12px 14px;text-align:left;font-size:.9rem;color:var(--navy)}
+.tip b{display:block;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.bar{height:4px;background:#E8EEF9;border-radius:4px;margin:16px 0 12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--tomato);animation:fill 7s linear forwards}
+@keyframes fill{to{width:100%}}
+.next{background:none;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer}
+.bsteps{list-style:none;padding:0;margin:10px auto 0;text-align:left;max-width:280px;font-size:.92rem;color:#A0A8B5}
+.bsteps li{padding:5px 0 5px 26px;position:relative}
+.bsteps li:before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;border:2px solid #D5DCE7}
+.bsteps li.on{color:var(--navy);font-weight:700}.bsteps li.ok{color:var(--navy)}
+.bsteps li.ok:before{background:#5CC28A;border-color:#5CC28A}
+.plan{text-align:left;padding-left:0;list-style:none;margin:0 0 14px;font-size:.88rem;color:var(--ink)}
+.plan li{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.plan b{display:block;color:var(--tomato);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase}
+
+.pk-sub{font-size:.85rem;color:var(--muted);margin:0 0 10px}
+.idot{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--blue);color:#fff;font:700 .7rem/1 var(--sans);border:0;padding:0;vertical-align:middle}
+.pk-box{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--blue);padding:8px;border-radius:18px;box-shadow:inset 0 -4px 0 var(--blue-d)}
+.pk-slot{aspect-ratio:1;background:#DCE7FB;border-radius:10px;overflow:hidden;border:2px dashed #A9C4FF}
+.pk-slot.in{border:0;animation:pop .3s}
+.pk-slot img{width:100%;height:100%;object-fit:cover;display:block}
+.pk-count{text-align:center;font-weight:700;color:var(--navy);font-size:.85rem;margin:8px 0}
+.pk-tray{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pk-item{position:relative;text-align:center;font-size:.72rem;color:var(--navy);font-weight:600;line-height:1.2}
+.pk-food{display:block;width:100%;padding:0;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;margin-bottom:3px}
+.pk-food img{width:100%;height:auto;display:block}
+.pk-item .idot{position:absolute;top:4px;right:4px;cursor:pointer;box-shadow:0 0 0 2px #fff}
+.pk-item.used .pk-food{opacity:.3;filter:grayscale(1)}
+.pk-recipe{position:absolute;inset:0;background:#fff;border-radius:20px;padding:34px 10px 10px;overflow-y:auto;z-index:2}
+.pk-recipe img{width:100%;height:auto;display:block;border-radius:10px}
+.btn-w{width:100%;border:0;cursor:pointer;font:inherit;font-weight:700}
+.trail{list-style:none;padding:0 0 0 6px;margin:10px 0 14px;position:relative}
+.trail:before{content:"";position:absolute;left:21px;top:16px;bottom:16px;border-left:3px dashed var(--tomato)}
+.trail li{position:relative;display:flex;gap:10px;align-items:center;padding:0 0 14px 44px;opacity:0;animation:tin .5s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.trail .pin{position:absolute;left:2px;top:50%;margin-top:-17px;width:34px;height:34px;border-radius:50%;background:var(--tomato);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff}
+.trail img{width:58px;height:auto;border-radius:6px;flex:none;box-shadow:0 3px 8px rgba(23,43,77,.15)}
+.trail b{display:block;color:var(--navy);font-family:var(--serif);font-weight:500}
+.trail p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.35}
+.trail .goal .pin{background:#5CC28A}
+
+.offer li{display:flex;align-items:center;gap:8px}
+.offer li .vn{flex:1}
+.offer li .vp{font-weight:700;color:#8a94a6;text-decoration:line-through;white-space:nowrap}
+.vtot{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed #cfd8ea;margin-top:10px;padding-top:10px;font-weight:700}
+.vtot s{color:#C2362B;font-size:1.15rem}
+.timer{margin:10px auto 14px;font-weight:700;color:var(--tomato);font-size:.95rem}.timer b{font-variant-numeric:tabular-nums;font-size:1.2rem}.cd{font-variant-numeric:tabular-nums}
+
+.bul li{display:flex;align-items:center;gap:8px}
+.bi{width:24px;height:24px;flex:none;color:var(--tomato);background:#FFE9E4;border-radius:8px;padding:3px;box-sizing:content-box}
+section{padding:30px 0}.hero{padding:10px 0 24px}.rule{margin-bottom:12px}
+h2{margin-bottom:6px}
+.unlocked-bar{position:sticky;top:0;z-index:60;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.lb-sec,.guar{margin-top:0}
+.car .who img.av{width:48px!important;height:48px!important;border-radius:50%;object-fit:cover;flex:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="ck" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#C2362B"/><path d="M5.5 10.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+
+<div class="unlocked-bar">Discount <span data-code>LUNCHBOX</span> applied · expires in <span class="cd" data-cd>15:00</span></div>
+<div class="topbar"><div class="wrap"><span class="brand">The Everyday Plate <i>Kids</i></span></div></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>60 Recipes Your Child With Prediabetes Can Take to School</h1>
+      <p class="sub">Kid-approved lunches, breakfasts, dinners and snacks, plus a 4-week family meal plan. Tonight's dinner becomes tomorrow's lunchbox.</p>
+      <ul class="bul">
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8.2" r="3.2"/><path d="M6.8 7.4a3.2 3.2 0 0 1 6.4 0z" fill="currentColor"/><path d="M13 7.4h3.2"/><path d="M5 21v-3.5a5 5 0 0 1 10 0V21"/><path d="M15.5 15.5l2.2-2.6v-2.2M17.7 10.7l1.6-.2"/></svg>60 kid-approved recipes</li>
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8.5 14.5l2 2 4-4"/></svg>4-week family meal plan</li>
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5"/><path d="M4.5 16.5v2a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2"/></svg>Instant digital download</li>
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12c-2-2.6-3.6-3.9-5.2-3.9a3.9 3.9 0 0 0 0 7.8c1.6 0 3.2-1.3 5.2-3.9zm0 0c2 2.6 3.6 3.9 5.2 3.9a3.9 3.9 0 0 0 0-7.8c-1.6 0-3.2 1.3-5.2 3.9z"/></svg>Lifetime access</li>
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.4"/><path d="M10.5 18h3"/></svg>Print or use on your phone</li>
+        <li><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg>7-day money-back guarantee</li>
+      </ul>
+      <div class="buy">
+        <a class="btn" href="#" data-checkout>GET THE KIDS KIT</a>
+        
+      </div>
+    </div>
+    <img class="mock" src="/kids/img/kit-mockup.webp" alt="The Everyday Plate Kids printable kit: every guide and bonus" width="1400" height="876" fetchpriority="high">
+  </div>
+</section>
+
+<!-- LOOK INSIDE: recipe carousel -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center"><span class="kicker">peek inside</span><h2>Real food your kids already like</h2><span class="rule"></span></div>
+    <div class="car" data-car><div class="track">
+      <div class="it"><img src="/kids/img/recipe-1.webp" alt="Mini Pizza Night recipe page" width="800" height="1035" loading="lazy"></div>
+      <div class="it"><img src="/kids/img/recipe-2.webp" alt="Cheesy Broccoli Egg Cups recipe page" width="800" height="1035" loading="lazy"></div>
+      <div class="it"><img src="/kids/img/recipe-3.webp" alt="Chicken Quesadilla Night recipe page" width="800" height="1035" loading="lazy"></div>
+      <div class="it"><div class="slot">[RECIPE PAGE]</div></div>
+      <div class="it"><div class="slot">[RECIPE PAGE]</div></div>
+    </div></div>
+    <p class="center" style="color:var(--muted);font-size:.9rem;margin-top:8px">Every recipe: prep time, simple steps and a <b style="color:var(--navy)">Tomorrow's Lunchbox</b> idea.</p>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS carousel -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center"><span class="kicker">from real families</span><h2>What families are saying</h2><span class="rule"></span></div>
+    <div class="car quotes" data-car><div class="track">
+      <div class="it"><div class="quote"><p>&ldquo;My daughter is a picky eater, and dinner used to feel like a negotiation. The swap cards give me more ideas without turning every meal into an argument.&rdquo;</p><div class="who"><img class="av" src="/kids/img/t1.webp" alt="Mary" width="160" height="160" loading="lazy"><span><b>Mary</b><br>Austin, Texas</span></div></div></div>
+      <div class="it"><div class="quote"><p>&ldquo;After our pediatrician&rsquo;s appointment, I knew we needed some changes, but I had no idea where to start. This is the kind of practical guidance I was looking for.&rdquo;</p><div class="who"><img class="av" src="/kids/img/t2.webp" alt="Emma" width="160" height="160" loading="lazy"><span><b>Emma</b><br>Tampa, Florida</span></div></div></div>
+      <div class="it"><div class="quote"><p>&ldquo;Between work, school and after-school activities, meal planning can get exhausting. Having a weekly plan and grocery list takes one more decision off my plate.&rdquo;</p><div class="who"><img class="av" src="/kids/img/t3.webp" alt="Michael" width="160" height="160" loading="lazy"><span><b>Michael</b><br>Raleigh, North Carolina</span></div></div></div>
+      <div class="it"><div class="quote"><p>&ldquo;I was overwhelmed trying to figure out what to cook for my son. Having dinner and tomorrow&rsquo;s lunchbox planned together makes our evenings so much easier.&rdquo;</p><div class="who"><img class="av" src="/kids/img/t4.webp" alt="Sarah" width="160" height="160" loading="lazy"><span><b>Sarah</b><br>Columbus, Ohio</span></div></div></div>
+    </div></div>
+  
+  </div>
+</section>
+
+<!-- LUNCHBOX GAME -->
+<section class="lb-sec" id="lunchbox">
+  <div class="wrap">
+    <span class="kicker">a little surprise</span>
+    <h2>Open the lunchbox, unlock your discount</h2>
+    <p>Answer 6 quick questions about your child. It takes less than a minute, and your answers stay on your phone.</p>
+    <button class="lbx" type="button" aria-label="Open the lunchbox" data-open-lb>
+      <svg viewBox="0 0 240 190" aria-hidden="true">
+        <rect x="20" y="78" width="200" height="104" rx="22" fill="#2563EB"/>
+        <rect x="20" y="78" width="200" height="22" fill="#1D4ED8"/>
+        <rect x="100" y="112" width="40" height="22" rx="6" fill="#FFFBF3"/>
+        <circle cx="120" cy="123" r="4" fill="#C2362B"/>
+        <g class="lid">
+          <rect x="20" y="52" width="200" height="30" rx="14" fill="#3B82F6"/>
+          <path d="M88 52 v-20 a12 12 0 0 1 12-12 h40 a12 12 0 0 1 12 12 v20" fill="none" stroke="#172B4D" stroke-width="9" stroke-linecap="round"/>
+        </g>
+        <path d="M58 152 l10-8 10 8 10-8 10 8" fill="none" stroke="#A9C4FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="M150 150 a10 10 0 1 0 20 0 a10 10 0 1 0 -20 0" fill="#FF7A8A"/>
+      </svg>
+    </button>
+    <span class="lb-hint">Tap the lunchbox</span>
+  </div>
+</section>
+
+
+
+<!-- WHAT'S INSIDE -->
+<section>
+  <div class="wrap">
+    <div class="center"><span class="kicker">everything in one kit</span><h2>What's inside</h2><span class="rule"></span></div>
+    <div class="car inside-car" data-car><div class="track">
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-start-here.webp" alt="" width="600" height="777" loading="lazy"><em>START HERE</em><b>Your First 7 Days</b><span>One page a day, so you know where to begin.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-meal-plan.webp" alt="" width="600" height="777" loading="lazy"><em>PLAN</em><b>4-Week Family Meal Plan</b><span>Breakfast, lunch, snack and dinner.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-recipes.webp" alt="" width="600" height="777" loading="lazy"><em>RECIPES</em><b>60 Kid-Approved Recipes</b><span>15 breakfasts, 20 dinners, 15 lunchboxes, 10 snacks.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-grocery.webp" alt="" width="600" height="777" loading="lazy"><em>SHOP</em><b>Weekly Grocery Lists</b><span>With budget-friendly swaps.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-pediatrician.webp" alt="" width="600" height="777" loading="lazy"><em>DOCTOR</em><b>Pediatrician Visit Sheet</b><span>Questions to bring and notes.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-talking.webp" alt="" width="600" height="777" loading="lazy"><em>TALK</em><b>Talking With Your Child</b><span>Kind words for ages 6–9 and 10–14.</span></div></div>
+      <div class="it"><div class="tile"><img class="cov" src="/kids/img/cover-fridge-planner.webp" alt="" width="600" height="777" loading="lazy"><em>FRIDGE</em><b>Weekly Fridge Planner</b><span>The whole week on one page.</span></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center"><h2>How it works</h2><span class="rule"></span></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><p><b>Download</b><br>The kit arrives by email right after checkout.</p></div>
+      <div class="step"><span class="n">2</span><p><b>Open "Start Here"</b><br>Follow the first 7 days, one page at a time.</p></div>
+      <div class="step"><span class="n">3</span><p><b>Cook once, pack twice</b><br>Dinner for the family, leftovers for school.</p></div>
+    </div>
+    <div class="center"><div class="buy">
+      <a class="btn" href="#" data-checkout>GET THE 60 RECIPES</a>
+      
+    </div></div>
+  </div>
+</section>
+
+<!-- BONUSES carousel -->
+<section>
+  <div class="wrap">
+    <div class="center"><span class="kicker">included free</span><h2>Bonuses</h2><span class="rule"></span></div>
+    <div class="car" data-car><div class="track">
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-cafeteria.webp" alt="" width="600" height="777" loading="lazy"><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-cafeteria.webp" alt="" width="600" height="777" loading="lazy"><h3>School Cafeteria Guide</h3><p>How to help your child choose at the lunch line.</p></div></div>
+      <div class="it"><div class="bonus"><img class="cov" src="/kids/img/bonus-lunchbox-ideas.webp" alt="" width="600" height="777" loading="lazy"><h3>Lunchbox Ideas Cards</h3><p>Mix-and-match cards to pack a lunch in minutes.</p></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- NUTRITIONIST -->
+<section>
+  <div class="wrap narrow">
+    <div class="rd">
+      <div class="slot">[PHOTO]</div>
+      <div><span class="kicker" style="font-size:1.2rem">recipe review</span><h3>Reviewed by a nutrition professional</h3>
+      <p style="margin-bottom:4px">"[NUTRITIONIST STATEMENT: what she reviewed and when]"</p>
+      <small><b>[Name]</b>, [credentials and license number]</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section class="alt">
+  <div class="wrap">
+    <div class="fit">
+      <div><h3>This kit is for you if…</h3><ul><li>Your child (6 to 14) was told their blood sugar is in the prediabetes range</li><li>You want a ready plan for this week, not more reading</li><li>You'd like the whole family to eat the same food</li><li>Packing school lunches is a daily headache</li></ul></div>
+      <div><h3>It's not for you if…</h3><ul><li>You're looking for a diet or weight program for your child</li><li>You want to replace your pediatrician's care</li><li>Your child has type 1 diabetes or another condition with its own meal plan</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section>
+  <div class="wrap narrow">
+    <div class="center"><span class="kicker">everything you get today</span><h2>The Everyday Plate Kids</h2><span class="rule"></span></div>
+    <div class="offer">
+      <ul>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Start Here: Your First 7 Days</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">4-Week Family Meal Plan</span><span class="vp">$9</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">60 Kid-Approved Recipes</span><span class="vp">$12</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Weekly Grocery Lists</span><span class="vp">$5</span></li>
+                <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Pediatrician sheet + talking guide</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Weekly Fridge Planner</span><span class="vp">$5</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Bonus: School Cafeteria Guide</span><span class="vp">$7</span></li>
+        <li><svg class="ck"><use href="#ck"/></svg><span class="vn">Bonus: Lunchbox Ideas Cards</span><span class="vp">$5</span></li>
+      </ul>
+      <div class="vtot"><span>Total value</span><s>$57</s></div>
+      <div class="center">
+        <p class="mini" style="margin:10px 0 0">Today, everything for</p>
+        <div class="price">$[PRICE]</div>
+        <p class="mini" style="margin-top:6px">One-time payment · Lifetime access</p>
+        <div class="buy" style="margin-top:12px">
+          <a class="btn" href="#" data-checkout>GET INSTANT ACCESS</a>
+          
+        </div>
+      </div>
+    </div>
+    <div class="guar"><div class="seal"><b>7</b>DAY<br>GUARANTEE</div><p><b>Try it for 7 days.</b> If the kit isn't a good fit for your family, email us within 7 days for a full refund.</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap">
+    <div class="center"><h2>Questions parents ask</h2><span class="rule"></span></div>
+    <div class="faq">
+      <details><summary>What ages is this kit for?</summary><p>Kids ages 6 to 14. The recipes are family meals, so everyone at the table can eat them.</p></details>
+      <details><summary>Is it a diet for my child?</summary><p>No. There's no weighing and no "forbidden foods." It's a practical meal plan for the whole family.</p></details>
+      <details><summary>My child is a very picky eater. Will this work?</summary><p>The recipes use foods kids already know, and every recipe comes with simple ideas for when they won't eat something.</p></details>
+      <details><summary>Do I need to talk to my pediatrician first?</summary><p>Yes. Always follow the guidance of your child's pediatrician or dietitian. The kit has a sheet to bring to your next visit.</p></details>
+      <details><summary>What about food allergies?</summary><p>Each recipe lists its ingredients so you can check them. Adjust or skip any recipe that doesn't suit your child.</p></details>
+      <details><summary>How do I get the kit?</summary><p>Right after checkout you'll receive an email with the download link. Nothing is shipped.</p></details>
+    </div>
+    <div class="center"><div class="buy">
+      <a class="btn" href="#" data-checkout>GET THE KIDS KIT</a>
+      
+    </div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap center">
+    <p><b>The Everyday Plate Kids</b></p>
+    <p>This kit is for educational purposes only and is not medical advice. It does not replace the care of your child's pediatrician, registered dietitian or care team. Always follow their guidance before changing your child's meals. The families quoted on this page received the recipes for free to test.</p>
+    <p><a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/disclaimer/">Disclaimer</a> · <a href="/contact/">Contact</a></p>
+  </div>
+</footer>
+
+<script>
+// Auto-scrolling carousels: move slowly on their own, can be dragged/swiped both ways,
+// and start moving again shortly after the finger or mouse is released.
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-car]').forEach(function(car){
+    var track = car.querySelector('.track');
+    var items = Array.prototype.slice.call(track.children);
+    items.forEach(function(n){ var c=n.cloneNode(true); c.setAttribute('aria-hidden','true'); track.appendChild(c); });
+    var half = function(){ return track.scrollWidth/2; };
+    var held = false, resumeAt = 0, pos = 0, speed = 0.35; // px per frame
+    function wrap(){ var h=half(); if(car.scrollLeft>=h) car.scrollLeft-=h; else if(car.scrollLeft<=0) car.scrollLeft+=h; }
+    function hold(){ held = true; }
+    function release(){ held = false; resumeAt = performance.now()+1200; }
+    car.addEventListener('touchstart', hold, {passive:true});
+    car.addEventListener('touchend', release); car.addEventListener('touchcancel', release);
+    // mouse drag on desktop
+    var down=false, sx=0, sl=0;
+    car.addEventListener('mousedown', function(e){ down=true; hold(); sx=e.pageX; sl=car.scrollLeft; car.style.cursor='grabbing'; e.preventDefault(); });
+    window.addEventListener('mousemove', function(e){ if(!down) return; car.scrollLeft = sl-(e.pageX-sx); wrap(); });
+    window.addEventListener('mouseup', function(){ if(!down) return; down=false; car.style.cursor=''; release(); });
+    car.addEventListener('wheel', function(){ hold(); release(); }, {passive:true});
+    car.addEventListener('scroll', function(){ if(held) wrap(); }, {passive:true});
+    if (reduce) return;
+    pos = car.scrollLeft;
+    function tick(now){
+      if(!held && now>resumeAt){
+        if(Math.abs(car.scrollLeft-pos)>2) pos = car.scrollLeft; // user moved it
+        pos += speed; if(pos>=half()) pos -= half();
+        car.scrollLeft = pos;
+      } else { pos = car.scrollLeft; }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+})();
+</script>
+
+<div class="ov" id="lbov" role="dialog" aria-modal="true" aria-label="Lunchbox quiz">
+  <div class="box">
+    <button class="x" type="button" aria-label="Close" data-close-lb>&times;</button>
+    <div id="lbbody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var CODE='LUNCHBOX', KEY='epk_lunchbox';
+  var Q=[
+    {q:"When your child is hungry after school, what do they reach for first?",o:["Chips or crackers","Cookies or candy","Juice or soda","Whatever is in the pantry"],
+     f:["Crunchy and salty is the classic after-school craving.","A sweet tooth after a long school day is very common.","Lots of kids drink their snacks without noticing.","Kids eat what's easiest to grab. That's good news: you decide what's in the pantry."],
+     t:"Kids are much more likely to try a food they helped choose or prepare. Small jobs in the kitchen go a long way."},
+    {q:"What usually comes back in the lunchbox uneaten?",o:["The veggies","The sandwich","Almost everything","Nothing, it's the snacks I worry about"],
+     f:["Veggies coming home is the number one lunchbox story.","A soggy sandwich at noon is a tough sell.","When everything comes back, it's usually the format, not the food.","An empty lunchbox is a great place to start from."],
+     t:"Many children need to see a new food again and again before they accept it. Offering it calmly, without pressure, really helps."},
+    {q:"How do school mornings go at your house?",o:["Rushed, every single day","They skip breakfast","It depends on the day","Pretty calm"],
+     f:["Rushed mornings are the reality for most families.","Skipping breakfast is very common in school-age kids.","Some days just run away from you.","A calm morning is a great base to build on."],
+     t:"A breakfast with some protein and fiber can help kids feel full and focused until lunch. It doesn't have to take more than 5 minutes."},
+    {q:"Since the doctor's visit, what weighs on you the most?",o:["Not knowing what to pack","Saying \"no\" all the time","My child feeling different","Getting it wrong"],
+     f:["Not knowing where to start is the most common feeling after that visit.","Nobody wants food to become a daily battle.","Wanting your child to feel normal shows how much you care.","Worrying about getting it wrong means you're taking it seriously."],
+     t:"Prediabetes in kids has become common in the U.S., and pediatricians often recommend simple changes the whole family makes together."},
+    {q:"How often do you end up making two different meals?",o:["Almost every day","A few times a week","Rarely","I'd love to stop doing it"],
+     f:["Cooking twice every night is exhausting.","Even a few times a week adds up.","You've already found what works for your table.","You can. One family dinner is the goal of this kit."],
+     t:"When the whole family eats the same meal, kids don't feel singled out, and the new habits are much more likely to stick."},
+    {q:"What would make you feel this is going well?",o:["My child eats with us, happily","They feel normal at school","I feel confident about meals","Less arguing about food"],
+     f:["Happy family dinners are the heart of this kit.","Fitting in at school matters so much at this age.","Confidence comes from having a plan you trust.","Calmer meals are possible, step by step."],
+     t:"Eating habits built in childhood often carry into adulthood. What you start now can support your child's health for years."}
+  ];
+  var ov=document.getElementById('lbov'), body=document.getElementById('lbbody'), btn=document.querySelector('[data-open-lb]'), i=0, ans=[], timer;
+  var MS=15*60*1000, tk;
+  function fmt(t){ t=Math.max(0,Math.ceil(t/1000)); var m=Math.floor(t/60), x=t%60; return (m<10?'0':'')+m+':'+(x<10?'0':'')+x; }
+  function expire(){
+    clearInterval(tk); document.body.classList.remove('unlocked');
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.removeAttribute('data-coupon'); });
+    document.querySelectorAll('[data-cd]').forEach(function(e){ e.textContent='expired'; });
+  }
+  function setUnlocked(end){
+    document.body.classList.add('unlocked');
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.setAttribute('data-coupon',CODE); });
+    clearInterval(tk);
+    var run=function(){ var left=end-Date.now(); if(left<=0) return expire(); document.querySelectorAll('[data-cd]').forEach(function(e){ e.textContent=fmt(left); }); };
+    run(); tk=setInterval(run,1000);
+  }
+  try{ var sv=+localStorage.getItem(KEY); if(sv>Date.now()) setUnlocked(sv); }catch(e){}
+  function prog(){ var h='<div class="prog">'; for(var k=0;k<Q.length;k++) h+='<i class="'+(k<=i?'on':'')+'"></i>'; return h+'</div>'; }
+  function show(){
+    clearTimeout(timer);
+    if(i>=Q.length) return packBox();
+    var x=Q[i], h=prog()+'<div class="qn">QUESTION '+(i+1)+' OF '+Q.length+'</div><h3>'+x.q+'</h3><div class="opts">';
+    x.o.forEach(function(t,k){ h+='<button type="button" class="opt" data-k="'+k+'">'+t+'</button>'; });
+    body.innerHTML=h+'</div>';
+    body.querySelectorAll('.opt').forEach(function(b){ b.onclick=function(){
+      var k=+b.dataset.k; ans[i]=k; body.querySelectorAll('.opt').forEach(function(o){o.disabled=true;});
+      b.classList.add('picked'); setTimeout(function(){ between(x,k); },500);
+    };});
+  }
+  function between(x,k){
+    var last=(i===Q.length-1);
+    body.innerHTML=prog()+'<div class="mid"><div class="spin"></div><p class="fb">'+x.f[k]+'</p><div class="tip"><b>Did you know?</b><span>'+x.t+'</span></div><div class="bar"><i></i></div><button type="button" class="next">'+(last?'Pack the lunchbox':'Next question')+'</button></div>';
+    var go=function(){ i++; show(); };
+    body.querySelector('.next').onclick=go;
+    timer=setTimeout(go,7000);
+  }
+  var FOODS=[
+    {id:'pizza',n:'Mini pizza',r:'/kids/img/recipe-1.webp'},{id:'carrots',n:'Carrot sticks'},{id:'strawberries',n:'Strawberries'},
+    {id:'eggcups',n:'Broccoli egg cups',r:'/kids/img/recipe-2.webp'},{id:'grapes',n:'Grapes'},{id:'quesadilla',n:'Quesadilla',r:'/kids/img/recipe-3.webp'},
+    {id:'broccoli',n:'Broccoli'},{id:'apples',n:'Apple slices'},{id:'crackers',n:'Whole-grain crackers'}
+  ], packed=[];
+  function packBox(){
+    clearTimeout(timer); packed=[];
+    var h='<div class="qn">LAST STEP</div><h3>Pack tomorrow\u2019s lunchbox</h3><p class="pk-sub">Tap 6 foods to fill the lunchbox. Tap the <span class="idot">i</span> to see the recipe.</p><div class="pk-box" id="pkbox">';
+    for(var k=0;k<6;k++) h+='<div class="pk-slot" data-s="'+k+'"></div>';
+    h+='</div><div class="pk-count" id="pkc">0 of 6 packed</div><div class="pk-tray">';
+    FOODS.forEach(function(f){ h+='<div class="pk-item" data-id="'+f.id+'"><button type="button" class="pk-food" aria-label="Add '+f.n+'"><img src="/kids/img/f-'+f.id+'.webp" alt="" width="160" height="160"></button><span>'+f.n+'</span>'+(f.r?'<button type="button" class="idot" data-r="'+f.r+'" aria-label="See the '+f.n+' recipe">i</button>':'')+'</div>'; });
+    body.innerHTML=h+'</div><div class="pk-recipe" id="pkr" hidden><button type="button" class="x" id="pkrx" aria-label="Close recipe">&times;</button><img alt="Recipe page" id="pkri"></div>';
+    body.querySelectorAll('.pk-food').forEach(function(bt){ bt.onclick=function(){
+      var it=bt.parentNode, id=it.dataset.id; if(it.classList.contains('used')||packed.length>=6) return;
+      packed.push(id); it.classList.add('used');
+      var slot=body.querySelector('.pk-slot[data-s="'+(packed.length-1)+'"]'); slot.innerHTML='<img src="/kids/img/f-'+id+'.webp" alt="">'; slot.classList.add('in');
+      document.getElementById('pkc').textContent=packed.length+' of 6 packed';
+      if(packed.length===6) setTimeout(boxDone,700);
+    };});
+    body.querySelectorAll('.idot[data-r]').forEach(function(d){ d.onclick=function(){ document.getElementById('pkri').src=d.dataset.r; document.getElementById('pkr').hidden=false; }; });
+    document.getElementById('pkrx').onclick=function(){ document.getElementById('pkr').hidden=true; };
+  }
+  function confetti(){ var cols=['#C2362B','#2563EB','#FFC94D','#5CC28A','#FF7A8A'], c='<div class="conf">'; for(var k=0;k<26;k++) c+='<span style="left:'+(Math.random()*100)+'%;background:'+cols[k%5]+';animation-delay:'+(Math.random()*.5)+'s"></span>'; return c+'</div>'; }
+  function boxDone(){
+    var end=Date.now()+MS; try{ localStorage.setItem(KEY,String(end)); }catch(e){}
+    body.innerHTML=confetti()+'<div class="done"><span class="kicker">lunchbox complete</span><h3>Congratulations for taking care of the one you love.</h3><p>You packed a lunchbox your child can enjoy. Here is your discount:</p><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><div class="timer">Your code expires in <b data-cd>15:00</b></div><button type="button" class="btn btn-w" id="gopath">SHOW MY FAMILY PATH</button></div>';
+    document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
+    document.getElementById('gopath').onclick=building;
+    setUnlocked(end);
+  }
+  function building(){
+    var steps=["Reading your answers","Matching recipes your child will like","Planning your first week","Drawing your path"], n=0;
+    body.innerHTML='<div class="mid build"><div class="spin big"></div><h3>Creating your family plan\u2026</h3><ul class="bsteps">'+steps.map(function(t){return '<li>'+t+'</li>';}).join('')+'</ul></div>';
+    var lis=body.querySelectorAll('.bsteps li');
+    (function tick(){ if(n>0) lis[n-1].className='ok'; if(n<lis.length){ lis[n].className='on'; n++; timer=setTimeout(tick,1100); } else timer=setTimeout(trail,700); })();
+  }
+  function trail(){
+    var a=ans;
+    var start=[ "Open \u201cStart Here\u201d and pack Day 1\u2019s lunch tonight.",
+                "Agree on 3 \u201cyes\u201d snacks with your child, so you say yes more than no.",
+                "Serve one family dinner this week that everyone eats. No special plate.",
+                "Start small: one swap this week, not ten. Day 1 shows you which one." ][a[3]||0];
+    var shop=[ "Take your child shopping with this week\u2019s list. Let them pick a crunchy swap for chips, like popcorn or whole-grain crackers.",
+               "Take your child shopping and let them choose 2 fruits for sweet-snack time.",
+               "Take your child shopping and let them pick a fun water bottle and a fruit to flavor their water.",
+               "Take your child shopping and let them fill one grab-and-go shelf for after school." ][a[0]||0];
+    var cook=(a[2]===0||a[2]===1) ? "Make 2 grab-and-go breakfasts on Sunday, so rushed mornings get easier." : "Cook one of the 20 family dinners together this week.";
+    var school=a[1]===0 ? "Hide the veggies inside the meal, like the quesadilla wraps, instead of on the side." : (a[1]===2 ? "Let your child help pack tomorrow\u2019s lunchbox the night before." : "Turn tonight\u2019s dinner into tomorrow\u2019s lunchbox.");
+    var fifth = a[3]===2 ? {img:'cover-talking',t:'Talk it through',d:'Use the kind words for your child\u2019s age, so food never feels like a punishment.'}
+              : (a[4]===0||a[4]===3) ? {img:'cover-meal-plan',t:'One dinner for everyone',d:'Follow the 4-week plan and stop cooking two meals.'}
+              : {img:'cover-fridge-planner',t:'Put it on the fridge',d:'Fill in the weekly planner together, so everyone knows what\u2019s next.'};
+    var stops=[{img:'cover-start-here',t:'Start here',d:start},{img:'cover-grocery',t:'Shop together',d:shop},{img:'cover-recipes',t:'Cook this week',d:cook},{img:'bonus-lunchbox-ideas',t:'Pack for school',d:school},fifth];
+    var h='<div class="done"><span class="kicker">your family path</span><h3>Follow this path, one step at a time</h3></div><ol class="trail">';
+    stops.forEach(function(st,k){ h+='<li style="animation-delay:'+(k*.25)+'s"><span class="pin">'+(k+1)+'</span><img src="/kids/img/'+st.img+'.webp" alt="" width="600" height="777"><div><b>'+st.t+'</b><p>'+st.d+'</p></div></li>'; });
+    h+='<li class="goal" style="animation-delay:'+(stops.length*.25)+'s"><span class="pin">\u2713</span><div><b>Calmer meals, together</b><p>Everything for this path is inside the kit.</p></div></li></ol>';
+    h+='<div class="done"><div class="code"><b>'+CODE+'</b><button class="copy" type="button" id="cp">Copy</button></div><div class="timer">Expires in <b data-cd></b></div><a class="btn" href="#" data-checkout data-coupon="'+CODE+'">GET THE KIT WITH MY DISCOUNT</a></div>';
+    body.innerHTML=h;
+    document.getElementById('cp').onclick=function(){ try{navigator.clipboard.writeText(CODE);}catch(e){} this.textContent='Copied'; };
+    body.parentNode.scrollTop=0;
+  }
+  function open(){ btn.classList.add('open'); setTimeout(function(){ i=0; ans=[]; show(); ov.classList.add('on'); document.body.style.overflow='hidden'; },350); }
+  function close(){ clearTimeout(timer); ov.classList.remove('on'); btn.classList.remove('open'); document.body.style.overflow=''; }
+  btn.onclick=open;
+  document.querySelector('[data-close-lb]').onclick=close;
+  ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  // checkout links: add the coupon when unlocked (destination still to be set)
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-checkout]'); if(!a) return;
+    var href=a.getAttribute('href'); if(!href||href==='#'){ e.preventDefault(); return; }
+    var c=a.getAttribute('data-coupon'); if(c){ e.preventDefault(); location.href=href+(href.indexOf('?')<0?'?':'&')+'coupon='+encodeURIComponent(c); }
+  });
+})();
+</script>
+</body>
+</html>
